@@ -1,1 +1,4176 @@
-[]
+[
+  {
+    "id": "vec_01_standard_new_regime_baseline",
+    "description": "Standard salaried New Regime baseline (18L gross, no events, all deltas 0)",
+    "baseline": {
+      "financialYear": "2026-27",
+      "taxRegime": "new",
+      "income": {
+        "annualGross": 1800000,
+        "expectedHikePct": 8,
+        "oldRegimeDeductions": 0
+      },
+      "expenses": {
+        "monthlyFixed": 45000,
+        "monthlyVariable": 25000,
+        "inflationPct": 6
+      },
+      "assets": {
+        "liquidCash": 500000,
+        "equityPortfolio": 1000000,
+        "monthlySip": 35000,
+        "expectedEquityReturnPct": 12
+      }
+    },
+    "overrides": {
+      "events": []
+    },
+    "expected": {
+      "horizonMonths": 60,
+      "baseline": {
+        "finalNetWorth": 7819262,
+        "minRunwayMonths": 7.61,
+        "totalTaxPaid": 1109181
+      },
+      "whatIf": {
+        "finalNetWorth": 7819262,
+        "minRunwayMonths": 7.61,
+        "lowestLiquidCash": 532433,
+        "lowestCashMonth": 1,
+        "totalTaxPaid": 1109181,
+        "breakEvenMonth": null
+      },
+      "deltas": {
+        "netWorthDiff": 0,
+        "taxDiff": 0,
+        "runwayDiffMonths": 0.0
+      },
+      "monthlySeries": [
+        {
+          "month": 1,
+          "baselineNetWorth": 1577783,
+          "whatIfNetWorth": 1577783,
+          "liquidCash": 532433
+        },
+        {
+          "month": 2,
+          "baselineNetWorth": 1656020,
+          "whatIfNetWorth": 1656020,
+          "liquidCash": 564867
+        },
+        {
+          "month": 3,
+          "baselineNetWorth": 1734715,
+          "whatIfNetWorth": 1734715,
+          "liquidCash": 597300
+        },
+        {
+          "month": 4,
+          "baselineNetWorth": 1813873,
+          "whatIfNetWorth": 1813873,
+          "liquidCash": 629733
+        },
+        {
+          "month": 5,
+          "baselineNetWorth": 1893497,
+          "whatIfNetWorth": 1893497,
+          "liquidCash": 662167
+        },
+        {
+          "month": 6,
+          "baselineNetWorth": 1973594,
+          "whatIfNetWorth": 1973594,
+          "liquidCash": 694600
+        },
+        {
+          "month": 7,
+          "baselineNetWorth": 2054167,
+          "whatIfNetWorth": 2054167,
+          "liquidCash": 727033
+        },
+        {
+          "month": 8,
+          "baselineNetWorth": 2135222,
+          "whatIfNetWorth": 2135222,
+          "liquidCash": 759467
+        },
+        {
+          "month": 9,
+          "baselineNetWorth": 2216763,
+          "whatIfNetWorth": 2216763,
+          "liquidCash": 791900
+        },
+        {
+          "month": 10,
+          "baselineNetWorth": 2298795,
+          "whatIfNetWorth": 2298795,
+          "liquidCash": 824333
+        },
+        {
+          "month": 11,
+          "baselineNetWorth": 2381323,
+          "whatIfNetWorth": 2381323,
+          "liquidCash": 856767
+        },
+        {
+          "month": 12,
+          "baselineNetWorth": 2464352,
+          "whatIfNetWorth": 2464352,
+          "liquidCash": 889200
+        },
+        {
+          "month": 13,
+          "baselineNetWorth": 2553190,
+          "whatIfNetWorth": 2553190,
+          "liquidCash": 926937
+        },
+        {
+          "month": 14,
+          "baselineNetWorth": 2642540,
+          "whatIfNetWorth": 2642540,
+          "liquidCash": 964675
+        },
+        {
+          "month": 15,
+          "baselineNetWorth": 2732406,
+          "whatIfNetWorth": 2732406,
+          "liquidCash": 1002412
+        },
+        {
+          "month": 16,
+          "baselineNetWorth": 2822793,
+          "whatIfNetWorth": 2822793,
+          "liquidCash": 1040149
+        },
+        {
+          "month": 17,
+          "baselineNetWorth": 2913707,
+          "whatIfNetWorth": 2913707,
+          "liquidCash": 1077887
+        },
+        {
+          "month": 18,
+          "baselineNetWorth": 3005153,
+          "whatIfNetWorth": 3005153,
+          "liquidCash": 1115624
+        },
+        {
+          "month": 19,
+          "baselineNetWorth": 3097135,
+          "whatIfNetWorth": 3097135,
+          "liquidCash": 1153361
+        },
+        {
+          "month": 20,
+          "baselineNetWorth": 3189660,
+          "whatIfNetWorth": 3189660,
+          "liquidCash": 1191099
+        },
+        {
+          "month": 21,
+          "baselineNetWorth": 3282733,
+          "whatIfNetWorth": 3282733,
+          "liquidCash": 1228836
+        },
+        {
+          "month": 22,
+          "baselineNetWorth": 3376360,
+          "whatIfNetWorth": 3376360,
+          "liquidCash": 1266573
+        },
+        {
+          "month": 23,
+          "baselineNetWorth": 3470545,
+          "whatIfNetWorth": 3470545,
+          "liquidCash": 1304311
+        },
+        {
+          "month": 24,
+          "baselineNetWorth": 3565295,
+          "whatIfNetWorth": 3565295,
+          "liquidCash": 1342048
+        },
+        {
+          "month": 25,
+          "baselineNetWorth": 3666320,
+          "whatIfNetWorth": 3666320,
+          "liquidCash": 1385491
+        },
+        {
+          "month": 26,
+          "baselineNetWorth": 3767922,
+          "whatIfNetWorth": 3767922,
+          "liquidCash": 1428935
+        },
+        {
+          "month": 27,
+          "baselineNetWorth": 3870105,
+          "whatIfNetWorth": 3870105,
+          "liquidCash": 1472378
+        },
+        {
+          "month": 28,
+          "baselineNetWorth": 3972876,
+          "whatIfNetWorth": 3972876,
+          "liquidCash": 1515822
+        },
+        {
+          "month": 29,
+          "baselineNetWorth": 4076240,
+          "whatIfNetWorth": 4076240,
+          "liquidCash": 1559265
+        },
+        {
+          "month": 30,
+          "baselineNetWorth": 4180203,
+          "whatIfNetWorth": 4180203,
+          "liquidCash": 1602708
+        },
+        {
+          "month": 31,
+          "baselineNetWorth": 4284772,
+          "whatIfNetWorth": 4284772,
+          "liquidCash": 1646152
+        },
+        {
+          "month": 32,
+          "baselineNetWorth": 4389951,
+          "whatIfNetWorth": 4389951,
+          "liquidCash": 1689595
+        },
+        {
+          "month": 33,
+          "baselineNetWorth": 4495748,
+          "whatIfNetWorth": 4495748,
+          "liquidCash": 1733039
+        },
+        {
+          "month": 34,
+          "baselineNetWorth": 4602169,
+          "whatIfNetWorth": 4602169,
+          "liquidCash": 1776482
+        },
+        {
+          "month": 35,
+          "baselineNetWorth": 4709219,
+          "whatIfNetWorth": 4709219,
+          "liquidCash": 1819925
+        },
+        {
+          "month": 36,
+          "baselineNetWorth": 4816905,
+          "whatIfNetWorth": 4816905,
+          "liquidCash": 1863369
+        },
+        {
+          "month": 37,
+          "baselineNetWorth": 4930873,
+          "whatIfNetWorth": 4930873,
+          "liquidCash": 1912451
+        },
+        {
+          "month": 38,
+          "baselineNetWorth": 5045489,
+          "whatIfNetWorth": 5045489,
+          "liquidCash": 1961533
+        },
+        {
+          "month": 39,
+          "baselineNetWorth": 5160760,
+          "whatIfNetWorth": 5160760,
+          "liquidCash": 2010615
+        },
+        {
+          "month": 40,
+          "baselineNetWorth": 5276693,
+          "whatIfNetWorth": 5276693,
+          "liquidCash": 2059696
+        },
+        {
+          "month": 41,
+          "baselineNetWorth": 5393295,
+          "whatIfNetWorth": 5393295,
+          "liquidCash": 2108778
+        },
+        {
+          "month": 42,
+          "baselineNetWorth": 5510572,
+          "whatIfNetWorth": 5510572,
+          "liquidCash": 2157860
+        },
+        {
+          "month": 43,
+          "baselineNetWorth": 5628531,
+          "whatIfNetWorth": 5628531,
+          "liquidCash": 2206942
+        },
+        {
+          "month": 44,
+          "baselineNetWorth": 5747179,
+          "whatIfNetWorth": 5747179,
+          "liquidCash": 2256024
+        },
+        {
+          "month": 45,
+          "baselineNetWorth": 5866523,
+          "whatIfNetWorth": 5866523,
+          "liquidCash": 2305106
+        },
+        {
+          "month": 46,
+          "baselineNetWorth": 5986569,
+          "whatIfNetWorth": 5986569,
+          "liquidCash": 2354188
+        },
+        {
+          "month": 47,
+          "baselineNetWorth": 6107325,
+          "whatIfNetWorth": 6107325,
+          "liquidCash": 2403270
+        },
+        {
+          "month": 48,
+          "baselineNetWorth": 6228797,
+          "whatIfNetWorth": 6228797,
+          "liquidCash": 2452352
+        },
+        {
+          "month": 49,
+          "baselineNetWorth": 6357177,
+          "whatIfNetWorth": 6357177,
+          "liquidCash": 2507618
+        },
+        {
+          "month": 50,
+          "baselineNetWorth": 6486289,
+          "whatIfNetWorth": 6486289,
+          "liquidCash": 2562884
+        },
+        {
+          "month": 51,
+          "baselineNetWorth": 6616139,
+          "whatIfNetWorth": 6616139,
+          "liquidCash": 2618149
+        },
+        {
+          "month": 52,
+          "baselineNetWorth": 6746735,
+          "whatIfNetWorth": 6746735,
+          "liquidCash": 2673415
+        },
+        {
+          "month": 53,
+          "baselineNetWorth": 6878084,
+          "whatIfNetWorth": 6878084,
+          "liquidCash": 2728681
+        },
+        {
+          "month": 54,
+          "baselineNetWorth": 7010194,
+          "whatIfNetWorth": 7010194,
+          "liquidCash": 2783947
+        },
+        {
+          "month": 55,
+          "baselineNetWorth": 7143072,
+          "whatIfNetWorth": 7143072,
+          "liquidCash": 2839213
+        },
+        {
+          "month": 56,
+          "baselineNetWorth": 7276726,
+          "whatIfNetWorth": 7276726,
+          "liquidCash": 2894479
+        },
+        {
+          "month": 57,
+          "baselineNetWorth": 7411165,
+          "whatIfNetWorth": 7411165,
+          "liquidCash": 2949745
+        },
+        {
+          "month": 58,
+          "baselineNetWorth": 7546395,
+          "whatIfNetWorth": 7546395,
+          "liquidCash": 3005011
+        },
+        {
+          "month": 59,
+          "baselineNetWorth": 7682425,
+          "whatIfNetWorth": 7682425,
+          "liquidCash": 3060277
+        },
+        {
+          "month": 60,
+          "baselineNetWorth": 7819262,
+          "whatIfNetWorth": 7819262,
+          "liquidCash": 3115542
+        }
+      ]
+    }
+  },
+  {
+    "id": "vec_02_new_regime_87a_boundary",
+    "description": "New Regime Section 87A boundary: 12.75L gross (12L taxable -> 0 income tax)",
+    "baseline": {
+      "financialYear": "2026-27",
+      "taxRegime": "new",
+      "income": {
+        "annualGross": 1275000,
+        "expectedHikePct": 0,
+        "oldRegimeDeductions": 0
+      },
+      "expenses": {
+        "monthlyFixed": 35000,
+        "monthlyVariable": 20000,
+        "inflationPct": 6
+      },
+      "assets": {
+        "liquidCash": 300000,
+        "equityPortfolio": 400000,
+        "monthlySip": 25000,
+        "expectedEquityReturnPct": 12
+      }
+    },
+    "overrides": {
+      "events": []
+    },
+    "expected": {
+      "horizonMonths": 60,
+      "baseline": {
+        "finalNetWorth": 4243356,
+        "minRunwayMonths": 5.93,
+        "totalTaxPaid": 0
+      },
+      "whatIf": {
+        "finalNetWorth": 4243356,
+        "minRunwayMonths": 5.93,
+        "lowestLiquidCash": 326250,
+        "lowestCashMonth": 1,
+        "totalTaxPaid": 0,
+        "breakEvenMonth": null
+      },
+      "deltas": {
+        "netWorthDiff": 0,
+        "taxDiff": 0,
+        "runwayDiffMonths": 0.0
+      },
+      "monthlySeries": [
+        {
+          "month": 1,
+          "baselineNetWorth": 755500,
+          "whatIfNetWorth": 755500,
+          "liquidCash": 326250
+        },
+        {
+          "month": 2,
+          "baselineNetWorth": 811293,
+          "whatIfNetWorth": 811293,
+          "liquidCash": 352500
+        },
+        {
+          "month": 3,
+          "baselineNetWorth": 867380,
+          "whatIfNetWorth": 867380,
+          "liquidCash": 378750
+        },
+        {
+          "month": 4,
+          "baselineNetWorth": 923767,
+          "whatIfNetWorth": 923767,
+          "liquidCash": 405000
+        },
+        {
+          "month": 5,
+          "baselineNetWorth": 980454,
+          "whatIfNetWorth": 980454,
+          "liquidCash": 431250
+        },
+        {
+          "month": 6,
+          "baselineNetWorth": 1037446,
+          "whatIfNetWorth": 1037446,
+          "liquidCash": 457500
+        },
+        {
+          "month": 7,
+          "baselineNetWorth": 1094746,
+          "whatIfNetWorth": 1094746,
+          "liquidCash": 483750
+        },
+        {
+          "month": 8,
+          "baselineNetWorth": 1152356,
+          "whatIfNetWorth": 1152356,
+          "liquidCash": 510000
+        },
+        {
+          "month": 9,
+          "baselineNetWorth": 1210279,
+          "whatIfNetWorth": 1210279,
+          "liquidCash": 536250
+        },
+        {
+          "month": 10,
+          "baselineNetWorth": 1268520,
+          "whatIfNetWorth": 1268520,
+          "liquidCash": 562500
+        },
+        {
+          "month": 11,
+          "baselineNetWorth": 1327080,
+          "whatIfNetWorth": 1327080,
+          "liquidCash": 588750
+        },
+        {
+          "month": 12,
+          "baselineNetWorth": 1385963,
+          "whatIfNetWorth": 1385963,
+          "liquidCash": 615000
+        },
+        {
+          "month": 13,
+          "baselineNetWorth": 1441873,
+          "whatIfNetWorth": 1441873,
+          "liquidCash": 637950
+        },
+        {
+          "month": 14,
+          "baselineNetWorth": 1498112,
+          "whatIfNetWorth": 1498112,
+          "liquidCash": 660900
+        },
+        {
+          "month": 15,
+          "baselineNetWorth": 1554684,
+          "whatIfNetWorth": 1554684,
+          "liquidCash": 683850
+        },
+        {
+          "month": 16,
+          "baselineNetWorth": 1611593,
+          "whatIfNetWorth": 1611593,
+          "liquidCash": 706800
+        },
+        {
+          "month": 17,
+          "baselineNetWorth": 1668840,
+          "whatIfNetWorth": 1668840,
+          "liquidCash": 729750
+        },
+        {
+          "month": 18,
+          "baselineNetWorth": 1726431,
+          "whatIfNetWorth": 1726431,
+          "liquidCash": 752700
+        },
+        {
+          "month": 19,
+          "baselineNetWorth": 1784369,
+          "whatIfNetWorth": 1784369,
+          "liquidCash": 775650
+        },
+        {
+          "month": 20,
+          "baselineNetWorth": 1842656,
+          "whatIfNetWorth": 1842656,
+          "liquidCash": 798600
+        },
+        {
+          "month": 21,
+          "baselineNetWorth": 1901296,
+          "whatIfNetWorth": 1901296,
+          "liquidCash": 821550
+        },
+        {
+          "month": 22,
+          "baselineNetWorth": 1960294,
+          "whatIfNetWorth": 1960294,
+          "liquidCash": 844500
+        },
+        {
+          "month": 23,
+          "baselineNetWorth": 2019652,
+          "whatIfNetWorth": 2019652,
+          "liquidCash": 867450
+        },
+        {
+          "month": 24,
+          "baselineNetWorth": 2079374,
+          "whatIfNetWorth": 2079374,
+          "liquidCash": 890400
+        },
+        {
+          "month": 25,
+          "baselineNetWorth": 2135966,
+          "whatIfNetWorth": 2135966,
+          "liquidCash": 909852
+        },
+        {
+          "month": 26,
+          "baselineNetWorth": 2192929,
+          "whatIfNetWorth": 2192929,
+          "liquidCash": 929304
+        },
+        {
+          "month": 27,
+          "baselineNetWorth": 2250267,
+          "whatIfNetWorth": 2250267,
+          "liquidCash": 948756
+        },
+        {
+          "month": 28,
+          "baselineNetWorth": 2307984,
+          "whatIfNetWorth": 2307984,
+          "liquidCash": 968208
+        },
+        {
+          "month": 29,
+          "baselineNetWorth": 2366084,
+          "whatIfNetWorth": 2366084,
+          "liquidCash": 987660
+        },
+        {
+          "month": 30,
+          "baselineNetWorth": 2424570,
+          "whatIfNetWorth": 2424570,
+          "liquidCash": 1007112
+        },
+        {
+          "month": 31,
+          "baselineNetWorth": 2483447,
+          "whatIfNetWorth": 2483447,
+          "liquidCash": 1026564
+        },
+        {
+          "month": 32,
+          "baselineNetWorth": 2542717,
+          "whatIfNetWorth": 2542717,
+          "liquidCash": 1046016
+        },
+        {
+          "month": 33,
+          "baselineNetWorth": 2602386,
+          "whatIfNetWorth": 2602386,
+          "liquidCash": 1065468
+        },
+        {
+          "month": 34,
+          "baselineNetWorth": 2662458,
+          "whatIfNetWorth": 2662458,
+          "liquidCash": 1084920
+        },
+        {
+          "month": 35,
+          "baselineNetWorth": 2722935,
+          "whatIfNetWorth": 2722935,
+          "liquidCash": 1104372
+        },
+        {
+          "month": 36,
+          "baselineNetWorth": 2783823,
+          "whatIfNetWorth": 2783823,
+          "liquidCash": 1123824
+        },
+        {
+          "month": 37,
+          "baselineNetWorth": 2841417,
+          "whatIfNetWorth": 2841417,
+          "liquidCash": 1139568
+        },
+        {
+          "month": 38,
+          "baselineNetWorth": 2899429,
+          "whatIfNetWorth": 2899429,
+          "liquidCash": 1155312
+        },
+        {
+          "month": 39,
+          "baselineNetWorth": 2957865,
+          "whatIfNetWorth": 2957865,
+          "liquidCash": 1171056
+        },
+        {
+          "month": 40,
+          "baselineNetWorth": 3016727,
+          "whatIfNetWorth": 3016727,
+          "liquidCash": 1186800
+        },
+        {
+          "month": 41,
+          "baselineNetWorth": 3076020,
+          "whatIfNetWorth": 3076020,
+          "liquidCash": 1202545
+        },
+        {
+          "month": 42,
+          "baselineNetWorth": 3135749,
+          "whatIfNetWorth": 3135749,
+          "liquidCash": 1218289
+        },
+        {
+          "month": 43,
+          "baselineNetWorth": 3195918,
+          "whatIfNetWorth": 3195918,
+          "liquidCash": 1234033
+        },
+        {
+          "month": 44,
+          "baselineNetWorth": 3256531,
+          "whatIfNetWorth": 3256531,
+          "liquidCash": 1249777
+        },
+        {
+          "month": 45,
+          "baselineNetWorth": 3317593,
+          "whatIfNetWorth": 3317593,
+          "liquidCash": 1265521
+        },
+        {
+          "month": 46,
+          "baselineNetWorth": 3379107,
+          "whatIfNetWorth": 3379107,
+          "liquidCash": 1281265
+        },
+        {
+          "month": 47,
+          "baselineNetWorth": 3441080,
+          "whatIfNetWorth": 3441080,
+          "liquidCash": 1297009
+        },
+        {
+          "month": 48,
+          "baselineNetWorth": 3503515,
+          "whatIfNetWorth": 3503515,
+          "liquidCash": 1312753
+        },
+        {
+          "month": 49,
+          "baselineNetWorth": 3562486,
+          "whatIfNetWorth": 3562486,
+          "liquidCash": 1324567
+        },
+        {
+          "month": 50,
+          "baselineNetWorth": 3621929,
+          "whatIfNetWorth": 3621929,
+          "liquidCash": 1336381
+        },
+        {
+          "month": 51,
+          "baselineNetWorth": 3681848,
+          "whatIfNetWorth": 3681848,
+          "liquidCash": 1348195
+        },
+        {
+          "month": 52,
+          "baselineNetWorth": 3742249,
+          "whatIfNetWorth": 3742249,
+          "liquidCash": 1360009
+        },
+        {
+          "month": 53,
+          "baselineNetWorth": 3803135,
+          "whatIfNetWorth": 3803135,
+          "liquidCash": 1371822
+        },
+        {
+          "month": 54,
+          "baselineNetWorth": 3864512,
+          "whatIfNetWorth": 3864512,
+          "liquidCash": 1383636
+        },
+        {
+          "month": 55,
+          "baselineNetWorth": 3926384,
+          "whatIfNetWorth": 3926384,
+          "liquidCash": 1395450
+        },
+        {
+          "month": 56,
+          "baselineNetWorth": 3988757,
+          "whatIfNetWorth": 3988757,
+          "liquidCash": 1407264
+        },
+        {
+          "month": 57,
+          "baselineNetWorth": 4051636,
+          "whatIfNetWorth": 4051636,
+          "liquidCash": 1419077
+        },
+        {
+          "month": 58,
+          "baselineNetWorth": 4115025,
+          "whatIfNetWorth": 4115025,
+          "liquidCash": 1430891
+        },
+        {
+          "month": 59,
+          "baselineNetWorth": 4178930,
+          "whatIfNetWorth": 4178930,
+          "liquidCash": 1442705
+        },
+        {
+          "month": 60,
+          "baselineNetWorth": 4243356,
+          "whatIfNetWorth": 4243356,
+          "liquidCash": 1454519
+        }
+      ]
+    }
+  },
+  {
+    "id": "vec_03_new_regime_marginal_relief",
+    "description": "New Regime Marginal Relief: 12.85L gross (12.10L taxable -> 10,000 tax before cess, 10,400/yr with cess)",
+    "baseline": {
+      "financialYear": "2026-27",
+      "taxRegime": "new",
+      "income": {
+        "annualGross": 1285000,
+        "expectedHikePct": 0,
+        "oldRegimeDeductions": 0
+      },
+      "expenses": {
+        "monthlyFixed": 35000,
+        "monthlyVariable": 20000,
+        "inflationPct": 6
+      },
+      "assets": {
+        "liquidCash": 300000,
+        "equityPortfolio": 400000,
+        "monthlySip": 25000,
+        "expectedEquityReturnPct": 12
+      }
+    },
+    "overrides": {
+      "events": []
+    },
+    "expected": {
+      "horizonMonths": 60,
+      "baseline": {
+        "finalNetWorth": 4241356,
+        "minRunwayMonths": 5.93,
+        "totalTaxPaid": 52000
+      },
+      "whatIf": {
+        "finalNetWorth": 4241356,
+        "minRunwayMonths": 5.93,
+        "lowestLiquidCash": 326217,
+        "lowestCashMonth": 1,
+        "totalTaxPaid": 52000,
+        "breakEvenMonth": null
+      },
+      "deltas": {
+        "netWorthDiff": 0,
+        "taxDiff": 0,
+        "runwayDiffMonths": 0.0
+      },
+      "monthlySeries": [
+        {
+          "month": 1,
+          "baselineNetWorth": 755467,
+          "whatIfNetWorth": 755467,
+          "liquidCash": 326217
+        },
+        {
+          "month": 2,
+          "baselineNetWorth": 811226,
+          "whatIfNetWorth": 811226,
+          "liquidCash": 352433
+        },
+        {
+          "month": 3,
+          "baselineNetWorth": 867280,
+          "whatIfNetWorth": 867280,
+          "liquidCash": 378650
+        },
+        {
+          "month": 4,
+          "baselineNetWorth": 923633,
+          "whatIfNetWorth": 923633,
+          "liquidCash": 404867
+        },
+        {
+          "month": 5,
+          "baselineNetWorth": 980288,
+          "whatIfNetWorth": 980288,
+          "liquidCash": 431083
+        },
+        {
+          "month": 6,
+          "baselineNetWorth": 1037246,
+          "whatIfNetWorth": 1037246,
+          "liquidCash": 457300
+        },
+        {
+          "month": 7,
+          "baselineNetWorth": 1094513,
+          "whatIfNetWorth": 1094513,
+          "liquidCash": 483517
+        },
+        {
+          "month": 8,
+          "baselineNetWorth": 1152089,
+          "whatIfNetWorth": 1152089,
+          "liquidCash": 509733
+        },
+        {
+          "month": 9,
+          "baselineNetWorth": 1209979,
+          "whatIfNetWorth": 1209979,
+          "liquidCash": 535950
+        },
+        {
+          "month": 10,
+          "baselineNetWorth": 1268186,
+          "whatIfNetWorth": 1268186,
+          "liquidCash": 562167
+        },
+        {
+          "month": 11,
+          "baselineNetWorth": 1326713,
+          "whatIfNetWorth": 1326713,
+          "liquidCash": 588383
+        },
+        {
+          "month": 12,
+          "baselineNetWorth": 1385563,
+          "whatIfNetWorth": 1385563,
+          "liquidCash": 614600
+        },
+        {
+          "month": 13,
+          "baselineNetWorth": 1441440,
+          "whatIfNetWorth": 1441440,
+          "liquidCash": 637517
+        },
+        {
+          "month": 14,
+          "baselineNetWorth": 1497645,
+          "whatIfNetWorth": 1497645,
+          "liquidCash": 660433
+        },
+        {
+          "month": 15,
+          "baselineNetWorth": 1554184,
+          "whatIfNetWorth": 1554184,
+          "liquidCash": 683350
+        },
+        {
+          "month": 16,
+          "baselineNetWorth": 1611059,
+          "whatIfNetWorth": 1611059,
+          "liquidCash": 706267
+        },
+        {
+          "month": 17,
+          "baselineNetWorth": 1668274,
+          "whatIfNetWorth": 1668274,
+          "liquidCash": 729183
+        },
+        {
+          "month": 18,
+          "baselineNetWorth": 1725831,
+          "whatIfNetWorth": 1725831,
+          "liquidCash": 752100
+        },
+        {
+          "month": 19,
+          "baselineNetWorth": 1783735,
+          "whatIfNetWorth": 1783735,
+          "liquidCash": 775017
+        },
+        {
+          "month": 20,
+          "baselineNetWorth": 1841989,
+          "whatIfNetWorth": 1841989,
+          "liquidCash": 797933
+        },
+        {
+          "month": 21,
+          "baselineNetWorth": 1900596,
+          "whatIfNetWorth": 1900596,
+          "liquidCash": 820850
+        },
+        {
+          "month": 22,
+          "baselineNetWorth": 1959561,
+          "whatIfNetWorth": 1959561,
+          "liquidCash": 843767
+        },
+        {
+          "month": 23,
+          "baselineNetWorth": 2018885,
+          "whatIfNetWorth": 2018885,
+          "liquidCash": 866683
+        },
+        {
+          "month": 24,
+          "baselineNetWorth": 2078574,
+          "whatIfNetWorth": 2078574,
+          "liquidCash": 889600
+        },
+        {
+          "month": 25,
+          "baselineNetWorth": 2135132,
+          "whatIfNetWorth": 2135132,
+          "liquidCash": 909019
+        },
+        {
+          "month": 26,
+          "baselineNetWorth": 2192062,
+          "whatIfNetWorth": 2192062,
+          "liquidCash": 928437
+        },
+        {
+          "month": 27,
+          "baselineNetWorth": 2249367,
+          "whatIfNetWorth": 2249367,
+          "liquidCash": 947856
+        },
+        {
+          "month": 28,
+          "baselineNetWorth": 2307051,
+          "whatIfNetWorth": 2307051,
+          "liquidCash": 967275
+        },
+        {
+          "month": 29,
+          "baselineNetWorth": 2365117,
+          "whatIfNetWorth": 2365117,
+          "liquidCash": 986693
+        },
+        {
+          "month": 30,
+          "baselineNetWorth": 2423570,
+          "whatIfNetWorth": 2423570,
+          "liquidCash": 1006112
+        },
+        {
+          "month": 31,
+          "baselineNetWorth": 2482413,
+          "whatIfNetWorth": 2482413,
+          "liquidCash": 1025531
+        },
+        {
+          "month": 32,
+          "baselineNetWorth": 2541651,
+          "whatIfNetWorth": 2541651,
+          "liquidCash": 1044949
+        },
+        {
+          "month": 33,
+          "baselineNetWorth": 2601286,
+          "whatIfNetWorth": 2601286,
+          "liquidCash": 1064368
+        },
+        {
+          "month": 34,
+          "baselineNetWorth": 2661324,
+          "whatIfNetWorth": 2661324,
+          "liquidCash": 1083787
+        },
+        {
+          "month": 35,
+          "baselineNetWorth": 2721768,
+          "whatIfNetWorth": 2721768,
+          "liquidCash": 1103205
+        },
+        {
+          "month": 36,
+          "baselineNetWorth": 2782623,
+          "whatIfNetWorth": 2782623,
+          "liquidCash": 1122624
+        },
+        {
+          "month": 37,
+          "baselineNetWorth": 2840183,
+          "whatIfNetWorth": 2840183,
+          "liquidCash": 1138335
+        },
+        {
+          "month": 38,
+          "baselineNetWorth": 2898163,
+          "whatIfNetWorth": 2898163,
+          "liquidCash": 1154046
+        },
+        {
+          "month": 39,
+          "baselineNetWorth": 2956565,
+          "whatIfNetWorth": 2956565,
+          "liquidCash": 1169756
+        },
+        {
+          "month": 40,
+          "baselineNetWorth": 3015394,
+          "whatIfNetWorth": 3015394,
+          "liquidCash": 1185467
+        },
+        {
+          "month": 41,
+          "baselineNetWorth": 3074654,
+          "whatIfNetWorth": 3074654,
+          "liquidCash": 1201178
+        },
+        {
+          "month": 42,
+          "baselineNetWorth": 3134349,
+          "whatIfNetWorth": 3134349,
+          "liquidCash": 1216889
+        },
+        {
+          "month": 43,
+          "baselineNetWorth": 3194485,
+          "whatIfNetWorth": 3194485,
+          "liquidCash": 1232600
+        },
+        {
+          "month": 44,
+          "baselineNetWorth": 3255064,
+          "whatIfNetWorth": 3255064,
+          "liquidCash": 1248310
+        },
+        {
+          "month": 45,
+          "baselineNetWorth": 3316093,
+          "whatIfNetWorth": 3316093,
+          "liquidCash": 1264021
+        },
+        {
+          "month": 46,
+          "baselineNetWorth": 3377574,
+          "whatIfNetWorth": 3377574,
+          "liquidCash": 1279732
+        },
+        {
+          "month": 47,
+          "baselineNetWorth": 3439513,
+          "whatIfNetWorth": 3439513,
+          "liquidCash": 1295443
+        },
+        {
+          "month": 48,
+          "baselineNetWorth": 3501915,
+          "whatIfNetWorth": 3501915,
+          "liquidCash": 1311153
+        },
+        {
+          "month": 49,
+          "baselineNetWorth": 3560853,
+          "whatIfNetWorth": 3560853,
+          "liquidCash": 1322934
+        },
+        {
+          "month": 50,
+          "baselineNetWorth": 3620262,
+          "whatIfNetWorth": 3620262,
+          "liquidCash": 1334714
+        },
+        {
+          "month": 51,
+          "baselineNetWorth": 3680148,
+          "whatIfNetWorth": 3680148,
+          "liquidCash": 1346495
+        },
+        {
+          "month": 52,
+          "baselineNetWorth": 3740515,
+          "whatIfNetWorth": 3740515,
+          "liquidCash": 1358275
+        },
+        {
+          "month": 53,
+          "baselineNetWorth": 3801368,
+          "whatIfNetWorth": 3801368,
+          "liquidCash": 1370056
+        },
+        {
+          "month": 54,
+          "baselineNetWorth": 3862712,
+          "whatIfNetWorth": 3862712,
+          "liquidCash": 1381836
+        },
+        {
+          "month": 55,
+          "baselineNetWorth": 3924551,
+          "whatIfNetWorth": 3924551,
+          "liquidCash": 1393616
+        },
+        {
+          "month": 56,
+          "baselineNetWorth": 3986891,
+          "whatIfNetWorth": 3986891,
+          "liquidCash": 1405397
+        },
+        {
+          "month": 57,
+          "baselineNetWorth": 4049736,
+          "whatIfNetWorth": 4049736,
+          "liquidCash": 1417177
+        },
+        {
+          "month": 58,
+          "baselineNetWorth": 4113092,
+          "whatIfNetWorth": 4113092,
+          "liquidCash": 1428958
+        },
+        {
+          "month": 59,
+          "baselineNetWorth": 4176964,
+          "whatIfNetWorth": 4176964,
+          "liquidCash": 1440738
+        },
+        {
+          "month": 60,
+          "baselineNetWorth": 4241356,
+          "whatIfNetWorth": 4241356,
+          "liquidCash": 1452519
+        }
+      ]
+    }
+  },
+  {
+    "id": "vec_04_old_regime_deductions",
+    "description": "Old Regime with 3.5L deductions (HRA + 80C + 80D) and expense delta",
+    "baseline": {
+      "financialYear": "2026-27",
+      "taxRegime": "old",
+      "income": {
+        "annualGross": 1800000,
+        "expectedHikePct": 7,
+        "oldRegimeDeductions": 350000
+      },
+      "expenses": {
+        "monthlyFixed": 50000,
+        "monthlyVariable": 20000,
+        "inflationPct": 6
+      },
+      "assets": {
+        "liquidCash": 400000,
+        "equityPortfolio": 900000,
+        "monthlySip": 30000,
+        "expectedEquityReturnPct": 12
+      }
+    },
+    "overrides": {
+      "events": [
+        {
+          "startMonth": 1,
+          "endMonth": 36,
+          "type": "EXPENSE_CHANGE",
+          "mode": "delta",
+          "value": 10000
+        }
+      ]
+    },
+    "expected": {
+      "horizonMonths": 60,
+      "baseline": {
+        "finalNetWorth": 6695175,
+        "minRunwayMonths": 6.14,
+        "totalTaxPaid": 1630615
+      },
+      "whatIf": {
+        "finalNetWorth": 6335175,
+        "minRunwayMonths": 5.25,
+        "lowestLiquidCash": 419850,
+        "lowestCashMonth": 1,
+        "totalTaxPaid": 1630615,
+        "breakEvenMonth": null
+      },
+      "deltas": {
+        "netWorthDiff": -360000,
+        "taxDiff": 0,
+        "runwayDiffMonths": -0.89
+      },
+      "monthlySeries": [
+        {
+          "month": 1,
+          "baselineNetWorth": 1369150,
+          "whatIfNetWorth": 1359150,
+          "liquidCash": 419850
+        },
+        {
+          "month": 2,
+          "baselineNetWorth": 1438693,
+          "whatIfNetWorth": 1418693,
+          "liquidCash": 439700
+        },
+        {
+          "month": 3,
+          "baselineNetWorth": 1508633,
+          "whatIfNetWorth": 1478633,
+          "liquidCash": 459550
+        },
+        {
+          "month": 4,
+          "baselineNetWorth": 1578974,
+          "whatIfNetWorth": 1538974,
+          "liquidCash": 479400
+        },
+        {
+          "month": 5,
+          "baselineNetWorth": 1649719,
+          "whatIfNetWorth": 1599719,
+          "liquidCash": 499250
+        },
+        {
+          "month": 6,
+          "baselineNetWorth": 1720874,
+          "whatIfNetWorth": 1660874,
+          "liquidCash": 519100
+        },
+        {
+          "month": 7,
+          "baselineNetWorth": 1792442,
+          "whatIfNetWorth": 1722442,
+          "liquidCash": 538950
+        },
+        {
+          "month": 8,
+          "baselineNetWorth": 1864427,
+          "whatIfNetWorth": 1784427,
+          "liquidCash": 558800
+        },
+        {
+          "month": 9,
+          "baselineNetWorth": 1936833,
+          "whatIfNetWorth": 1846833,
+          "liquidCash": 578650
+        },
+        {
+          "month": 10,
+          "baselineNetWorth": 2009665,
+          "whatIfNetWorth": 1909665,
+          "liquidCash": 598500
+        },
+        {
+          "month": 11,
+          "baselineNetWorth": 2082927,
+          "whatIfNetWorth": 1972927,
+          "liquidCash": 618350
+        },
+        {
+          "month": 12,
+          "baselineNetWorth": 2156622,
+          "whatIfNetWorth": 2036622,
+          "liquidCash": 638200
+        },
+        {
+          "month": 13,
+          "baselineNetWorth": 2233781,
+          "whatIfNetWorth": 2103781,
+          "liquidCash": 661074
+        },
+        {
+          "month": 14,
+          "baselineNetWorth": 2311382,
+          "whatIfNetWorth": 2171382,
+          "liquidCash": 683948
+        },
+        {
+          "month": 15,
+          "baselineNetWorth": 2389430,
+          "whatIfNetWorth": 2239430,
+          "liquidCash": 706822
+        },
+        {
+          "month": 16,
+          "baselineNetWorth": 2467930,
+          "whatIfNetWorth": 2307930,
+          "liquidCash": 729696
+        },
+        {
+          "month": 17,
+          "baselineNetWorth": 2546886,
+          "whatIfNetWorth": 2376886,
+          "liquidCash": 752570
+        },
+        {
+          "month": 18,
+          "baselineNetWorth": 2626304,
+          "whatIfNetWorth": 2446304,
+          "liquidCash": 775444
+        },
+        {
+          "month": 19,
+          "baselineNetWorth": 2706186,
+          "whatIfNetWorth": 2516186,
+          "liquidCash": 798318
+        },
+        {
+          "month": 20,
+          "baselineNetWorth": 2786539,
+          "whatIfNetWorth": 2586539,
+          "liquidCash": 821192
+        },
+        {
+          "month": 21,
+          "baselineNetWorth": 2867366,
+          "whatIfNetWorth": 2657366,
+          "liquidCash": 844066
+        },
+        {
+          "month": 22,
+          "baselineNetWorth": 2948673,
+          "whatIfNetWorth": 2728673,
+          "liquidCash": 866940
+        },
+        {
+          "month": 23,
+          "baselineNetWorth": 3030465,
+          "whatIfNetWorth": 2800465,
+          "liquidCash": 889814
+        },
+        {
+          "month": 24,
+          "baselineNetWorth": 3112745,
+          "whatIfNetWorth": 2872745,
+          "liquidCash": 912688
+        },
+        {
+          "month": 25,
+          "baselineNetWorth": 3198797,
+          "whatIfNetWorth": 2948797,
+          "liquidCash": 938840
+        },
+        {
+          "month": 26,
+          "baselineNetWorth": 3285349,
+          "whatIfNetWorth": 3025349,
+          "liquidCash": 964991
+        },
+        {
+          "month": 27,
+          "baselineNetWorth": 3372404,
+          "whatIfNetWorth": 3102404,
+          "liquidCash": 991143
+        },
+        {
+          "month": 28,
+          "baselineNetWorth": 3459968,
+          "whatIfNetWorth": 3179968,
+          "liquidCash": 1017295
+        },
+        {
+          "month": 29,
+          "baselineNetWorth": 3548047,
+          "whatIfNetWorth": 3258047,
+          "liquidCash": 1043446
+        },
+        {
+          "month": 30,
+          "baselineNetWorth": 3636644,
+          "whatIfNetWorth": 3336644,
+          "liquidCash": 1069598
+        },
+        {
+          "month": 31,
+          "baselineNetWorth": 3725766,
+          "whatIfNetWorth": 3415766,
+          "liquidCash": 1095750
+        },
+        {
+          "month": 32,
+          "baselineNetWorth": 3815418,
+          "whatIfNetWorth": 3495418,
+          "liquidCash": 1121901
+        },
+        {
+          "month": 33,
+          "baselineNetWorth": 3905605,
+          "whatIfNetWorth": 3575605,
+          "liquidCash": 1148053
+        },
+        {
+          "month": 34,
+          "baselineNetWorth": 3996332,
+          "whatIfNetWorth": 3656332,
+          "liquidCash": 1174205
+        },
+        {
+          "month": 35,
+          "baselineNetWorth": 4087605,
+          "whatIfNetWorth": 3737605,
+          "liquidCash": 1200356
+        },
+        {
+          "month": 36,
+          "baselineNetWorth": 4179429,
+          "whatIfNetWorth": 3819429,
+          "liquidCash": 1226508
+        },
+        {
+          "month": 37,
+          "baselineNetWorth": 4275362,
+          "whatIfNetWorth": 3915362,
+          "liquidCash": 1266211
+        },
+        {
+          "month": 38,
+          "baselineNetWorth": 4371857,
+          "whatIfNetWorth": 4011857,
+          "liquidCash": 1305915
+        },
+        {
+          "month": 39,
+          "baselineNetWorth": 4468920,
+          "whatIfNetWorth": 4108920,
+          "liquidCash": 1345618
+        },
+        {
+          "month": 40,
+          "baselineNetWorth": 4566556,
+          "whatIfNetWorth": 4206556,
+          "liquidCash": 1385321
+        },
+        {
+          "month": 41,
+          "baselineNetWorth": 4664772,
+          "whatIfNetWorth": 4304772,
+          "liquidCash": 1425025
+        },
+        {
+          "month": 42,
+          "baselineNetWorth": 4763572,
+          "whatIfNetWorth": 4403572,
+          "liquidCash": 1464728
+        },
+        {
+          "month": 43,
+          "baselineNetWorth": 4862964,
+          "whatIfNetWorth": 4502964,
+          "liquidCash": 1504431
+        },
+        {
+          "month": 44,
+          "baselineNetWorth": 4962953,
+          "whatIfNetWorth": 4602953,
+          "liquidCash": 1544135
+        },
+        {
+          "month": 45,
+          "baselineNetWorth": 5063544,
+          "whatIfNetWorth": 4703544,
+          "liquidCash": 1583838
+        },
+        {
+          "month": 46,
+          "baselineNetWorth": 5164745,
+          "whatIfNetWorth": 4804745,
+          "liquidCash": 1623541
+        },
+        {
+          "month": 47,
+          "baselineNetWorth": 5266560,
+          "whatIfNetWorth": 4906560,
+          "liquidCash": 1663245
+        },
+        {
+          "month": 48,
+          "baselineNetWorth": 5368996,
+          "whatIfNetWorth": 5008996,
+          "liquidCash": 1702948
+        },
+        {
+          "month": 49,
+          "baselineNetWorth": 5475908,
+          "whatIfNetWorth": 5115908,
+          "liquidCash": 1746499
+        },
+        {
+          "month": 50,
+          "baselineNetWorth": 5583453,
+          "whatIfNetWorth": 5223453,
+          "liquidCash": 1790049
+        },
+        {
+          "month": 51,
+          "baselineNetWorth": 5691637,
+          "whatIfNetWorth": 5331637,
+          "liquidCash": 1833600
+        },
+        {
+          "month": 52,
+          "baselineNetWorth": 5800468,
+          "whatIfNetWorth": 5440468,
+          "liquidCash": 1877151
+        },
+        {
+          "month": 53,
+          "baselineNetWorth": 5909952,
+          "whatIfNetWorth": 5549952,
+          "liquidCash": 1920702
+        },
+        {
+          "month": 54,
+          "baselineNetWorth": 6020096,
+          "whatIfNetWorth": 5660096,
+          "liquidCash": 1964253
+        },
+        {
+          "month": 55,
+          "baselineNetWorth": 6130905,
+          "whatIfNetWorth": 5770905,
+          "liquidCash": 2007803
+        },
+        {
+          "month": 56,
+          "baselineNetWorth": 6242387,
+          "whatIfNetWorth": 5882387,
+          "liquidCash": 2051354
+        },
+        {
+          "month": 57,
+          "baselineNetWorth": 6354548,
+          "whatIfNetWorth": 5994548,
+          "liquidCash": 2094905
+        },
+        {
+          "month": 58,
+          "baselineNetWorth": 6467395,
+          "whatIfNetWorth": 6107395,
+          "liquidCash": 2138456
+        },
+        {
+          "month": 59,
+          "baselineNetWorth": 6580935,
+          "whatIfNetWorth": 6220935,
+          "liquidCash": 2182006
+        },
+        {
+          "month": 60,
+          "baselineNetWorth": 6695175,
+          "whatIfNetWorth": 6335175,
+          "liquidCash": 2225557
+        }
+      ]
+    }
+  },
+  {
+    "id": "vec_05_sabbatical_then_hike",
+    "description": "6-month unpaid sabbatical (months 7-12 absolute 0) + 35% hike from month 13",
+    "baseline": {
+      "financialYear": "2026-27",
+      "taxRegime": "new",
+      "income": {
+        "annualGross": 1800000,
+        "expectedHikePct": 5,
+        "oldRegimeDeductions": 0
+      },
+      "expenses": {
+        "monthlyFixed": 40000,
+        "monthlyVariable": 20000,
+        "inflationPct": 5
+      },
+      "assets": {
+        "liquidCash": 600000,
+        "equityPortfolio": 800000,
+        "monthlySip": 30000,
+        "expectedEquityReturnPct": 12
+      }
+    },
+    "overrides": {
+      "events": [
+        {
+          "startMonth": 7,
+          "endMonth": 12,
+          "type": "INCOME_CHANGE",
+          "mode": "absolute",
+          "value": 0
+        },
+        {
+          "startMonth": 13,
+          "endMonth": 60,
+          "type": "INCOME_CHANGE",
+          "mode": "delta",
+          "value": 630000
+        }
+      ]
+    },
+    "expected": {
+      "horizonMonths": 60,
+      "baseline": {
+        "finalNetWorth": 7738509,
+        "minRunwayMonths": 10.79,
+        "totalTaxPaid": 957121
+      },
+      "whatIf": {
+        "finalNetWorth": 8632667,
+        "minRunwayMonths": 8.74,
+        "lowestLiquidCash": 524600,
+        "lowestCashMonth": 12,
+        "totalTaxPaid": 1562435,
+        "breakEvenMonth": 35
+      },
+      "deltas": {
+        "netWorthDiff": 894158,
+        "taxDiff": 605314,
+        "runwayDiffMonths": -2.05
+      },
+      "monthlySeries": [
+        {
+          "month": 1,
+          "baselineNetWorth": 1485733,
+          "whatIfNetWorth": 1485733,
+          "liquidCash": 647433
+        },
+        {
+          "month": 2,
+          "baselineNetWorth": 1571850,
+          "whatIfNetWorth": 1571850,
+          "liquidCash": 694867
+        },
+        {
+          "month": 3,
+          "baselineNetWorth": 1658353,
+          "whatIfNetWorth": 1658353,
+          "liquidCash": 742300
+        },
+        {
+          "month": 4,
+          "baselineNetWorth": 1745247,
+          "whatIfNetWorth": 1745247,
+          "liquidCash": 789733
+        },
+        {
+          "month": 5,
+          "baselineNetWorth": 1832535,
+          "whatIfNetWorth": 1832535,
+          "liquidCash": 837167
+        },
+        {
+          "month": 6,
+          "baselineNetWorth": 1920222,
+          "whatIfNetWorth": 1920222,
+          "liquidCash": 884600
+        },
+        {
+          "month": 7,
+          "baselineNetWorth": 2008312,
+          "whatIfNetWorth": 1870578,
+          "liquidCash": 824600
+        },
+        {
+          "month": 8,
+          "baselineNetWorth": 2096808,
+          "whatIfNetWorth": 1821038,
+          "liquidCash": 764600
+        },
+        {
+          "month": 9,
+          "baselineNetWorth": 2185715,
+          "whatIfNetWorth": 1771603,
+          "liquidCash": 704600
+        },
+        {
+          "month": 10,
+          "baselineNetWorth": 2275036,
+          "whatIfNetWorth": 1722273,
+          "liquidCash": 644600
+        },
+        {
+          "month": 11,
+          "baselineNetWorth": 2364776,
+          "whatIfNetWorth": 1673049,
+          "liquidCash": 584600
+        },
+        {
+          "month": 12,
+          "baselineNetWorth": 2454940,
+          "whatIfNetWorth": 1623934,
+          "liquidCash": 524600
+        },
+        {
+          "month": 13,
+          "baselineNetWorth": 2548471,
+          "whatIfNetWorth": 1755057,
+          "liquidCash": 614430
+        },
+        {
+          "month": 14,
+          "baselineNetWorth": 2642433,
+          "whatIfNetWorth": 1886593,
+          "liquidCash": 704260
+        },
+        {
+          "month": 15,
+          "baselineNetWorth": 2736831,
+          "whatIfNetWorth": 2018547,
+          "liquidCash": 794090
+        },
+        {
+          "month": 16,
+          "baselineNetWorth": 2831670,
+          "whatIfNetWorth": 2150921,
+          "liquidCash": 883920
+        },
+        {
+          "month": 17,
+          "baselineNetWorth": 2926953,
+          "whatIfNetWorth": 2283721,
+          "liquidCash": 973750
+        },
+        {
+          "month": 18,
+          "baselineNetWorth": 3022685,
+          "whatIfNetWorth": 2416951,
+          "liquidCash": 1063580
+        },
+        {
+          "month": 19,
+          "baselineNetWorth": 3118871,
+          "whatIfNetWorth": 2550615,
+          "liquidCash": 1153410
+        },
+        {
+          "month": 20,
+          "baselineNetWorth": 3215515,
+          "whatIfNetWorth": 2684717,
+          "liquidCash": 1243240
+        },
+        {
+          "month": 21,
+          "baselineNetWorth": 3312621,
+          "whatIfNetWorth": 2819262,
+          "liquidCash": 1333070
+        },
+        {
+          "month": 22,
+          "baselineNetWorth": 3410195,
+          "whatIfNetWorth": 2954253,
+          "liquidCash": 1422900
+        },
+        {
+          "month": 23,
+          "baselineNetWorth": 3508241,
+          "whatIfNetWorth": 3089697,
+          "liquidCash": 1512730
+        },
+        {
+          "month": 24,
+          "baselineNetWorth": 3606764,
+          "whatIfNetWorth": 3225597,
+          "liquidCash": 1602560
+        },
+        {
+          "month": 25,
+          "baselineNetWorth": 3708855,
+          "whatIfNetWorth": 3364225,
+          "liquidCash": 1694658
+        },
+        {
+          "month": 26,
+          "baselineNetWorth": 3811432,
+          "whatIfNetWorth": 3503319,
+          "liquidCash": 1786756
+        },
+        {
+          "month": 27,
+          "baselineNetWorth": 3914501,
+          "whatIfNetWorth": 3642882,
+          "liquidCash": 1878854
+        },
+        {
+          "month": 28,
+          "baselineNetWorth": 4018066,
+          "whatIfNetWorth": 3782921,
+          "liquidCash": 1970952
+        },
+        {
+          "month": 29,
+          "baselineNetWorth": 4122132,
+          "whatIfNetWorth": 3923438,
+          "liquidCash": 2063050
+        },
+        {
+          "month": 30,
+          "baselineNetWorth": 4226703,
+          "whatIfNetWorth": 4064440,
+          "liquidCash": 2155148
+        },
+        {
+          "month": 31,
+          "baselineNetWorth": 4331786,
+          "whatIfNetWorth": 4205931,
+          "liquidCash": 2247246
+        },
+        {
+          "month": 32,
+          "baselineNetWorth": 4437385,
+          "whatIfNetWorth": 4347916,
+          "liquidCash": 2339344
+        },
+        {
+          "month": 33,
+          "baselineNetWorth": 4543506,
+          "whatIfNetWorth": 4490400,
+          "liquidCash": 2431442
+        },
+        {
+          "month": 34,
+          "baselineNetWorth": 4650153,
+          "whatIfNetWorth": 4633387,
+          "liquidCash": 2523540
+        },
+        {
+          "month": 35,
+          "baselineNetWorth": 4757332,
+          "whatIfNetWorth": 4776884,
+          "liquidCash": 2615638
+        },
+        {
+          "month": 36,
+          "baselineNetWorth": 4865048,
+          "whatIfNetWorth": 4920894,
+          "liquidCash": 2707736
+        },
+        {
+          "month": 37,
+          "baselineNetWorth": 4976511,
+          "whatIfNetWorth": 5067805,
+          "liquidCash": 2802215
+        },
+        {
+          "month": 38,
+          "baselineNetWorth": 5088521,
+          "whatIfNetWorth": 5215240,
+          "liquidCash": 2896695
+        },
+        {
+          "month": 39,
+          "baselineNetWorth": 5201085,
+          "whatIfNetWorth": 5363205,
+          "liquidCash": 2991174
+        },
+        {
+          "month": 40,
+          "baselineNetWorth": 5314208,
+          "whatIfNetWorth": 5511705,
+          "liquidCash": 3085654
+        },
+        {
+          "month": 41,
+          "baselineNetWorth": 5427895,
+          "whatIfNetWorth": 5660745,
+          "liquidCash": 3180133
+        },
+        {
+          "month": 42,
+          "baselineNetWorth": 5542153,
+          "whatIfNetWorth": 5810330,
+          "liquidCash": 3274612
+        },
+        {
+          "month": 43,
+          "baselineNetWorth": 5656986,
+          "whatIfNetWorth": 5960467,
+          "liquidCash": 3369092
+        },
+        {
+          "month": 44,
+          "baselineNetWorth": 5772401,
+          "whatIfNetWorth": 6111160,
+          "liquidCash": 3463571
+        },
+        {
+          "month": 45,
+          "baselineNetWorth": 5888404,
+          "whatIfNetWorth": 6262416,
+          "liquidCash": 3558051
+        },
+        {
+          "month": 46,
+          "baselineNetWorth": 6005000,
+          "whatIfNetWorth": 6414239,
+          "liquidCash": 3652530
+        },
+        {
+          "month": 47,
+          "baselineNetWorth": 6122196,
+          "whatIfNetWorth": 6566635,
+          "liquidCash": 3747009
+        },
+        {
+          "month": 48,
+          "baselineNetWorth": 6239996,
+          "whatIfNetWorth": 6719611,
+          "liquidCash": 3841489
+        },
+        {
+          "month": 49,
+          "baselineNetWorth": 6361360,
+          "whatIfNetWorth": 6875672,
+          "liquidCash": 3938469
+        },
+        {
+          "month": 50,
+          "baselineNetWorth": 6483342,
+          "whatIfNetWorth": 7032324,
+          "liquidCash": 4035449
+        },
+        {
+          "month": 51,
+          "baselineNetWorth": 6605947,
+          "whatIfNetWorth": 7189572,
+          "liquidCash": 4132428
+        },
+        {
+          "month": 52,
+          "baselineNetWorth": 6729182,
+          "whatIfNetWorth": 7347424,
+          "liquidCash": 4229408
+        },
+        {
+          "month": 53,
+          "baselineNetWorth": 6853054,
+          "whatIfNetWorth": 7505884,
+          "liquidCash": 4326388
+        },
+        {
+          "month": 54,
+          "baselineNetWorth": 6977568,
+          "whatIfNetWorth": 7664958,
+          "liquidCash": 4423368
+        },
+        {
+          "month": 55,
+          "baselineNetWorth": 7102730,
+          "whatIfNetWorth": 7824654,
+          "liquidCash": 4520348
+        },
+        {
+          "month": 56,
+          "baselineNetWorth": 7228549,
+          "whatIfNetWorth": 7984977,
+          "liquidCash": 4617328
+        },
+        {
+          "month": 57,
+          "baselineNetWorth": 7355029,
+          "whatIfNetWorth": 8145934,
+          "liquidCash": 4714308
+        },
+        {
+          "month": 58,
+          "baselineNetWorth": 7482178,
+          "whatIfNetWorth": 8307530,
+          "liquidCash": 4811288
+        },
+        {
+          "month": 59,
+          "baselineNetWorth": 7610002,
+          "whatIfNetWorth": 8469772,
+          "liquidCash": 4908267
+        },
+        {
+          "month": 60,
+          "baselineNetWorth": 7738509,
+          "whatIfNetWorth": 8632667,
+          "liquidCash": 5005247
+        }
+      ]
+    }
+  },
+  {
+    "id": "vec_06_layoff_cash_crunch",
+    "description": "Layoff survival: 8-month zero income causing negative liquidCash, SIP pause, and 0 runway",
+    "baseline": {
+      "financialYear": "2026-27",
+      "taxRegime": "new",
+      "income": {
+        "annualGross": 1500000,
+        "expectedHikePct": 8,
+        "oldRegimeDeductions": 0
+      },
+      "expenses": {
+        "monthlyFixed": 55000,
+        "monthlyVariable": 25000,
+        "inflationPct": 6
+      },
+      "assets": {
+        "liquidCash": 250000,
+        "equityPortfolio": 600000,
+        "monthlySip": 20000,
+        "expectedEquityReturnPct": 12
+      }
+    },
+    "overrides": {
+      "events": [
+        {
+          "startMonth": 3,
+          "endMonth": 10,
+          "type": "INCOME_CHANGE",
+          "mode": "absolute",
+          "value": 0
+        }
+      ]
+    },
+    "expected": {
+      "horizonMonths": 60,
+      "baseline": {
+        "finalNetWorth": 4453698,
+        "minRunwayMonths": 3.34,
+        "totalTaxPaid": 724339
+      },
+      "whatIf": {
+        "finalNetWorth": 3403435,
+        "minRunwayMonths": 0.0,
+        "lowestLiquidCash": -356250,
+        "lowestCashMonth": 10,
+        "totalTaxPaid": 659339,
+        "breakEvenMonth": null
+      },
+      "deltas": {
+        "netWorthDiff": -1050263,
+        "taxDiff": -65000,
+        "runwayDiffMonths": -3.34
+      },
+      "monthlySeries": [
+        {
+          "month": 1,
+          "baselineNetWorth": 893075,
+          "whatIfNetWorth": 893075,
+          "liquidCash": 266875
+        },
+        {
+          "month": 2,
+          "baselineNetWorth": 936412,
+          "whatIfNetWorth": 936412,
+          "liquidCash": 283750
+        },
+        {
+          "month": 3,
+          "baselineNetWorth": 980014,
+          "whatIfNetWorth": 862939,
+          "liquidCash": 203750
+        },
+        {
+          "month": 4,
+          "baselineNetWorth": 1023883,
+          "whatIfNetWorth": 789531,
+          "liquidCash": 123750
+        },
+        {
+          "month": 5,
+          "baselineNetWorth": 1068021,
+          "whatIfNetWorth": 716188,
+          "liquidCash": 43750
+        },
+        {
+          "month": 6,
+          "baselineNetWorth": 1112433,
+          "whatIfNetWorth": 642913,
+          "liquidCash": -36250
+        },
+        {
+          "month": 7,
+          "baselineNetWorth": 1157120,
+          "whatIfNetWorth": 569704,
+          "liquidCash": -116250
+        },
+        {
+          "month": 8,
+          "baselineNetWorth": 1202085,
+          "whatIfNetWorth": 496564,
+          "liquidCash": -196250
+        },
+        {
+          "month": 9,
+          "baselineNetWorth": 1247330,
+          "whatIfNetWorth": 423492,
+          "liquidCash": -276250
+        },
+        {
+          "month": 10,
+          "baselineNetWorth": 1292860,
+          "whatIfNetWorth": 350489,
+          "liquidCash": -356250
+        },
+        {
+          "month": 11,
+          "baselineNetWorth": 1338676,
+          "whatIfNetWorth": 394632,
+          "liquidCash": -339375
+        },
+        {
+          "month": 12,
+          "baselineNetWorth": 1384782,
+          "whatIfNetWorth": 439047,
+          "liquidCash": -322500
+        },
+        {
+          "month": 13,
+          "baselineNetWorth": 1434819,
+          "whatIfNetWorth": 487377,
+          "liquidCash": -301985
+        },
+        {
+          "month": 14,
+          "baselineNetWorth": 1485152,
+          "whatIfNetWorth": 535986,
+          "liquidCash": -281470
+        },
+        {
+          "month": 15,
+          "baselineNetWorth": 1535784,
+          "whatIfNetWorth": 584876,
+          "liquidCash": -260955
+        },
+        {
+          "month": 16,
+          "baselineNetWorth": 1586716,
+          "whatIfNetWorth": 634049,
+          "liquidCash": -240440
+        },
+        {
+          "month": 17,
+          "baselineNetWorth": 1637953,
+          "whatIfNetWorth": 683509,
+          "liquidCash": -219925
+        },
+        {
+          "month": 18,
+          "baselineNetWorth": 1689496,
+          "whatIfNetWorth": 733258,
+          "liquidCash": -199410
+        },
+        {
+          "month": 19,
+          "baselineNetWorth": 1741350,
+          "whatIfNetWorth": 783300,
+          "liquidCash": -178895
+        },
+        {
+          "month": 20,
+          "baselineNetWorth": 1793518,
+          "whatIfNetWorth": 833637,
+          "liquidCash": -158380
+        },
+        {
+          "month": 21,
+          "baselineNetWorth": 1846002,
+          "whatIfNetWorth": 884272,
+          "liquidCash": -137865
+        },
+        {
+          "month": 22,
+          "baselineNetWorth": 1898806,
+          "whatIfNetWorth": 935208,
+          "liquidCash": -117350
+        },
+        {
+          "month": 23,
+          "baselineNetWorth": 1951932,
+          "whatIfNetWorth": 986449,
+          "liquidCash": -96835
+        },
+        {
+          "month": 24,
+          "baselineNetWorth": 2005385,
+          "whatIfNetWorth": 1037997,
+          "liquidCash": -76320
+        },
+        {
+          "month": 25,
+          "baselineNetWorth": 2062871,
+          "whatIfNetWorth": 1093559,
+          "liquidCash": -52101
+        },
+        {
+          "month": 26,
+          "baselineNetWorth": 2120689,
+          "whatIfNetWorth": 1149434,
+          "liquidCash": -27882
+        },
+        {
+          "month": 27,
+          "baselineNetWorth": 2178844,
+          "whatIfNetWorth": 1205626,
+          "liquidCash": -3663
+        },
+        {
+          "month": 28,
+          "baselineNetWorth": 2237338,
+          "whatIfNetWorth": 1262138,
+          "liquidCash": 20556
+        },
+        {
+          "month": 29,
+          "baselineNetWorth": 2296175,
+          "whatIfNetWorth": 1318973,
+          "liquidCash": 44775
+        },
+        {
+          "month": 30,
+          "baselineNetWorth": 2355358,
+          "whatIfNetWorth": 1376134,
+          "liquidCash": 68994
+        },
+        {
+          "month": 31,
+          "baselineNetWorth": 2414890,
+          "whatIfNetWorth": 1433624,
+          "liquidCash": 93213
+        },
+        {
+          "month": 32,
+          "baselineNetWorth": 2474776,
+          "whatIfNetWorth": 1491447,
+          "liquidCash": 117431
+        },
+        {
+          "month": 33,
+          "baselineNetWorth": 2535018,
+          "whatIfNetWorth": 1549606,
+          "liquidCash": 141650
+        },
+        {
+          "month": 34,
+          "baselineNetWorth": 2595621,
+          "whatIfNetWorth": 1608105,
+          "liquidCash": 165869
+        },
+        {
+          "month": 35,
+          "baselineNetWorth": 2656587,
+          "whatIfNetWorth": 1666946,
+          "liquidCash": 190088
+        },
+        {
+          "month": 36,
+          "baselineNetWorth": 2717921,
+          "whatIfNetWorth": 1726134,
+          "liquidCash": 214307
+        },
+        {
+          "month": 37,
+          "baselineNetWorth": 2783471,
+          "whatIfNetWorth": 1789515,
+          "liquidCash": 242371
+        },
+        {
+          "month": 38,
+          "baselineNetWorth": 2849396,
+          "whatIfNetWorth": 1853250,
+          "liquidCash": 270434
+        },
+        {
+          "month": 39,
+          "baselineNetWorth": 2915699,
+          "whatIfNetWorth": 1917342,
+          "liquidCash": 298498
+        },
+        {
+          "month": 40,
+          "baselineNetWorth": 2982384,
+          "whatIfNetWorth": 1981794,
+          "liquidCash": 326561
+        },
+        {
+          "month": 41,
+          "baselineNetWorth": 3049456,
+          "whatIfNetWorth": 2046610,
+          "liquidCash": 354625
+        },
+        {
+          "month": 42,
+          "baselineNetWorth": 3116918,
+          "whatIfNetWorth": 2111793,
+          "liquidCash": 382688
+        },
+        {
+          "month": 43,
+          "baselineNetWorth": 3184774,
+          "whatIfNetWorth": 2177348,
+          "liquidCash": 410752
+        },
+        {
+          "month": 44,
+          "baselineNetWorth": 3253028,
+          "whatIfNetWorth": 2243277,
+          "liquidCash": 438816
+        },
+        {
+          "month": 45,
+          "baselineNetWorth": 3321683,
+          "whatIfNetWorth": 2309586,
+          "liquidCash": 466879
+        },
+        {
+          "month": 46,
+          "baselineNetWorth": 3390745,
+          "whatIfNetWorth": 2376276,
+          "liquidCash": 494943
+        },
+        {
+          "month": 47,
+          "baselineNetWorth": 3460216,
+          "whatIfNetWorth": 2443353,
+          "liquidCash": 523006
+        },
+        {
+          "month": 48,
+          "baselineNetWorth": 3530102,
+          "whatIfNetWorth": 2510820,
+          "liquidCash": 551070
+        },
+        {
+          "month": 49,
+          "baselineNetWorth": 3604666,
+          "whatIfNetWorth": 2582941,
+          "liquidCash": 583393
+        },
+        {
+          "month": 50,
+          "baselineNetWorth": 3679652,
+          "whatIfNetWorth": 2655460,
+          "liquidCash": 615717
+        },
+        {
+          "month": 51,
+          "baselineNetWorth": 3755065,
+          "whatIfNetWorth": 2728381,
+          "liquidCash": 648040
+        },
+        {
+          "month": 52,
+          "baselineNetWorth": 3830909,
+          "whatIfNetWorth": 2801708,
+          "liquidCash": 680364
+        },
+        {
+          "month": 53,
+          "baselineNetWorth": 3907188,
+          "whatIfNetWorth": 2875445,
+          "liquidCash": 712688
+        },
+        {
+          "month": 54,
+          "baselineNetWorth": 3983907,
+          "whatIfNetWorth": 2949596,
+          "liquidCash": 745011
+        },
+        {
+          "month": 55,
+          "baselineNetWorth": 4061069,
+          "whatIfNetWorth": 3024166,
+          "liquidCash": 777335
+        },
+        {
+          "month": 56,
+          "baselineNetWorth": 4138680,
+          "whatIfNetWorth": 3099158,
+          "liquidCash": 809658
+        },
+        {
+          "month": 57,
+          "baselineNetWorth": 4216744,
+          "whatIfNetWorth": 3174576,
+          "liquidCash": 841982
+        },
+        {
+          "month": 58,
+          "baselineNetWorth": 4295265,
+          "whatIfNetWorth": 3250426,
+          "liquidCash": 874306
+        },
+        {
+          "month": 59,
+          "baselineNetWorth": 4374248,
+          "whatIfNetWorth": 3326711,
+          "liquidCash": 906629
+        },
+        {
+          "month": 60,
+          "baselineNetWorth": 4453698,
+          "whatIfNetWorth": 3403435,
+          "liquidCash": 938953
+        }
+      ]
+    }
+  },
+  {
+    "id": "vec_07_car_loan_and_downpayment",
+    "description": "Car purchase via 15L loan (EMI_ADD 31,000 for 60 months + 3L LUMP_SUM_OUTFLOW downpayment)",
+    "baseline": {
+      "financialYear": "2026-27",
+      "taxRegime": "new",
+      "income": {
+        "annualGross": 2400000,
+        "expectedHikePct": 8,
+        "oldRegimeDeductions": 0
+      },
+      "expenses": {
+        "monthlyFixed": 50000,
+        "monthlyVariable": 30000,
+        "inflationPct": 6
+      },
+      "assets": {
+        "liquidCash": 700000,
+        "equityPortfolio": 1500000,
+        "monthlySip": 50000,
+        "expectedEquityReturnPct": 12
+      }
+    },
+    "overrides": {
+      "events": [
+        {
+          "startMonth": 1,
+          "endMonth": 1,
+          "type": "LUMP_SUM_OUTFLOW",
+          "value": 300000
+        },
+        {
+          "startMonth": 1,
+          "endMonth": 60,
+          "type": "EMI_ADD",
+          "value": 31000
+        }
+      ]
+    },
+    "expected": {
+      "horizonMonths": 60,
+      "baseline": {
+        "finalNetWorth": 11121786,
+        "minRunwayMonths": 9.32,
+        "totalTaxPaid": 2095811
+      },
+      "whatIf": {
+        "finalNetWorth": 8961786,
+        "minRunwayMonths": 3.74,
+        "lowestLiquidCash": 414625,
+        "lowestCashMonth": 1,
+        "totalTaxPaid": 2095811,
+        "breakEvenMonth": null
+      },
+      "deltas": {
+        "netWorthDiff": -2160000,
+        "taxDiff": 0,
+        "runwayDiffMonths": -5.58
+      },
+      "monthlySeries": [
+        {
+          "month": 1,
+          "baselineNetWorth": 2311125,
+          "whatIfNetWorth": 1980125,
+          "liquidCash": 414625
+        },
+        {
+          "month": 2,
+          "baselineNetWorth": 2422905,
+          "whatIfNetWorth": 2060905,
+          "liquidCash": 429250
+        },
+        {
+          "month": 3,
+          "baselineNetWorth": 2535347,
+          "whatIfNetWorth": 2142347,
+          "liquidCash": 443875
+        },
+        {
+          "month": 4,
+          "baselineNetWorth": 2648456,
+          "whatIfNetWorth": 2224456,
+          "liquidCash": 458500
+        },
+        {
+          "month": 5,
+          "baselineNetWorth": 2762241,
+          "whatIfNetWorth": 2307241,
+          "liquidCash": 473125
+        },
+        {
+          "month": 6,
+          "baselineNetWorth": 2876707,
+          "whatIfNetWorth": 2390707,
+          "liquidCash": 487750
+        },
+        {
+          "month": 7,
+          "baselineNetWorth": 2991862,
+          "whatIfNetWorth": 2474862,
+          "liquidCash": 502375
+        },
+        {
+          "month": 8,
+          "baselineNetWorth": 3107711,
+          "whatIfNetWorth": 2559711,
+          "liquidCash": 517000
+        },
+        {
+          "month": 9,
+          "baselineNetWorth": 3224264,
+          "whatIfNetWorth": 2645264,
+          "liquidCash": 531625
+        },
+        {
+          "month": 10,
+          "baselineNetWorth": 3341525,
+          "whatIfNetWorth": 2731525,
+          "liquidCash": 546250
+        },
+        {
+          "month": 11,
+          "baselineNetWorth": 3459503,
+          "whatIfNetWorth": 2818503,
+          "liquidCash": 560875
+        },
+        {
+          "month": 12,
+          "baselineNetWorth": 3578204,
+          "whatIfNetWorth": 2906204,
+          "liquidCash": 575500
+        },
+        {
+          "month": 13,
+          "baselineNetWorth": 3704169,
+          "whatIfNetWorth": 3001169,
+          "liquidCash": 596658
+        },
+        {
+          "month": 14,
+          "baselineNetWorth": 3830872,
+          "whatIfNetWorth": 3096872,
+          "liquidCash": 617816
+        },
+        {
+          "month": 15,
+          "baselineNetWorth": 3958321,
+          "whatIfNetWorth": 3193321,
+          "liquidCash": 638974
+        },
+        {
+          "month": 16,
+          "baselineNetWorth": 4086522,
+          "whatIfNetWorth": 3290522,
+          "liquidCash": 660132
+        },
+        {
+          "month": 17,
+          "baselineNetWorth": 4215484,
+          "whatIfNetWorth": 3388484,
+          "liquidCash": 681290
+        },
+        {
+          "month": 18,
+          "baselineNetWorth": 4345214,
+          "whatIfNetWorth": 3487214,
+          "liquidCash": 702448
+        },
+        {
+          "month": 19,
+          "baselineNetWorth": 4475720,
+          "whatIfNetWorth": 3586720,
+          "liquidCash": 723606
+        },
+        {
+          "month": 20,
+          "baselineNetWorth": 4607009,
+          "whatIfNetWorth": 3687009,
+          "liquidCash": 744764
+        },
+        {
+          "month": 21,
+          "baselineNetWorth": 4739089,
+          "whatIfNetWorth": 3788089,
+          "liquidCash": 765922
+        },
+        {
+          "month": 22,
+          "baselineNetWorth": 4871969,
+          "whatIfNetWorth": 3889969,
+          "liquidCash": 787080
+        },
+        {
+          "month": 23,
+          "baselineNetWorth": 5005656,
+          "whatIfNetWorth": 3992656,
+          "liquidCash": 808238
+        },
+        {
+          "month": 24,
+          "baselineNetWorth": 5140158,
+          "whatIfNetWorth": 4096158,
+          "liquidCash": 829396
+        },
+        {
+          "month": 25,
+          "baselineNetWorth": 5282284,
+          "whatIfNetWorth": 4207284,
+          "liquidCash": 857355
+        },
+        {
+          "month": 26,
+          "baselineNetWorth": 5425242,
+          "whatIfNetWorth": 4319242,
+          "liquidCash": 885313
+        },
+        {
+          "month": 27,
+          "baselineNetWorth": 5569040,
+          "whatIfNetWorth": 4432040,
+          "liquidCash": 913272
+        },
+        {
+          "month": 28,
+          "baselineNetWorth": 5713686,
+          "whatIfNetWorth": 4545686,
+          "liquidCash": 941231
+        },
+        {
+          "month": 29,
+          "baselineNetWorth": 5859190,
+          "whatIfNetWorth": 4660190,
+          "liquidCash": 969189
+        },
+        {
+          "month": 30,
+          "baselineNetWorth": 6005558,
+          "whatIfNetWorth": 4775558,
+          "liquidCash": 997148
+        },
+        {
+          "month": 31,
+          "baselineNetWorth": 6152801,
+          "whatIfNetWorth": 4891801,
+          "liquidCash": 1025106
+        },
+        {
+          "month": 32,
+          "baselineNetWorth": 6300927,
+          "whatIfNetWorth": 5008927,
+          "liquidCash": 1053065
+        },
+        {
+          "month": 33,
+          "baselineNetWorth": 6449944,
+          "whatIfNetWorth": 5126944,
+          "liquidCash": 1081024
+        },
+        {
+          "month": 34,
+          "baselineNetWorth": 6599862,
+          "whatIfNetWorth": 5245862,
+          "liquidCash": 1108982
+        },
+        {
+          "month": 35,
+          "baselineNetWorth": 6750689,
+          "whatIfNetWorth": 5365689,
+          "liquidCash": 1136941
+        },
+        {
+          "month": 36,
+          "baselineNetWorth": 6902435,
+          "whatIfNetWorth": 5486435,
+          "liquidCash": 1164900
+        },
+        {
+          "month": 37,
+          "baselineNetWorth": 7062556,
+          "whatIfNetWorth": 5615556,
+          "liquidCash": 1200305
+        },
+        {
+          "month": 38,
+          "baselineNetWorth": 7223613,
+          "whatIfNetWorth": 5745613,
+          "liquidCash": 1235710
+        },
+        {
+          "month": 39,
+          "baselineNetWorth": 7385617,
+          "whatIfNetWorth": 5876617,
+          "liquidCash": 1271115
+        },
+        {
+          "month": 40,
+          "baselineNetWorth": 7548577,
+          "whatIfNetWorth": 6008577,
+          "liquidCash": 1306520
+        },
+        {
+          "month": 41,
+          "baselineNetWorth": 7712503,
+          "whatIfNetWorth": 6141503,
+          "liquidCash": 1341925
+        },
+        {
+          "month": 42,
+          "baselineNetWorth": 7877404,
+          "whatIfNetWorth": 6275404,
+          "liquidCash": 1377330
+        },
+        {
+          "month": 43,
+          "baselineNetWorth": 8043290,
+          "whatIfNetWorth": 6410290,
+          "liquidCash": 1412735
+        },
+        {
+          "month": 44,
+          "baselineNetWorth": 8210171,
+          "whatIfNetWorth": 6546171,
+          "liquidCash": 1448140
+        },
+        {
+          "month": 45,
+          "baselineNetWorth": 8378056,
+          "whatIfNetWorth": 6683056,
+          "liquidCash": 1483546
+        },
+        {
+          "month": 46,
+          "baselineNetWorth": 8546956,
+          "whatIfNetWorth": 6820956,
+          "liquidCash": 1518951
+        },
+        {
+          "month": 47,
+          "baselineNetWorth": 8716881,
+          "whatIfNetWorth": 6959881,
+          "liquidCash": 1554356
+        },
+        {
+          "month": 48,
+          "baselineNetWorth": 8887842,
+          "whatIfNetWorth": 7099842,
+          "liquidCash": 1589761
+        },
+        {
+          "month": 49,
+          "baselineNetWorth": 9067998,
+          "whatIfNetWorth": 7248998,
+          "liquidCash": 1633316
+        },
+        {
+          "month": 50,
+          "baselineNetWorth": 9249209,
+          "whatIfNetWorth": 7399209,
+          "liquidCash": 1676871
+        },
+        {
+          "month": 51,
+          "baselineNetWorth": 9431488,
+          "whatIfNetWorth": 7550488,
+          "liquidCash": 1720426
+        },
+        {
+          "month": 52,
+          "baselineNetWorth": 9614844,
+          "whatIfNetWorth": 7702844,
+          "liquidCash": 1763981
+        },
+        {
+          "month": 53,
+          "baselineNetWorth": 9799287,
+          "whatIfNetWorth": 7856287,
+          "liquidCash": 1807536
+        },
+        {
+          "month": 54,
+          "baselineNetWorth": 9984830,
+          "whatIfNetWorth": 8010830,
+          "liquidCash": 1851092
+        },
+        {
+          "month": 55,
+          "baselineNetWorth": 10171483,
+          "whatIfNetWorth": 8166483,
+          "liquidCash": 1894647
+        },
+        {
+          "month": 56,
+          "baselineNetWorth": 10359256,
+          "whatIfNetWorth": 8323256,
+          "liquidCash": 1938202
+        },
+        {
+          "month": 57,
+          "baselineNetWorth": 10548162,
+          "whatIfNetWorth": 8481162,
+          "liquidCash": 1981757
+        },
+        {
+          "month": 58,
+          "baselineNetWorth": 10738211,
+          "whatIfNetWorth": 8640211,
+          "liquidCash": 2025312
+        },
+        {
+          "month": 59,
+          "baselineNetWorth": 10929415,
+          "whatIfNetWorth": 8800415,
+          "liquidCash": 2068867
+        },
+        {
+          "month": 60,
+          "baselineNetWorth": 11121786,
+          "whatIfNetWorth": 8961786,
+          "liquidCash": 2112422
+        }
+      ]
+    }
+  },
+  {
+    "id": "vec_08_equity_redemption_ltcg",
+    "description": "Mutual fund redemption of 8L with gainRatio 0.5 (4L gain, 1.25L exempt, 35,750 LTCG tax)",
+    "baseline": {
+      "financialYear": "2026-27",
+      "taxRegime": "new",
+      "income": {
+        "annualGross": 2000000,
+        "expectedHikePct": 8,
+        "oldRegimeDeductions": 0
+      },
+      "expenses": {
+        "monthlyFixed": 45000,
+        "monthlyVariable": 25000,
+        "inflationPct": 6
+      },
+      "assets": {
+        "liquidCash": 300000,
+        "equityPortfolio": 1200000,
+        "monthlySip": 40000,
+        "expectedEquityReturnPct": 12
+      }
+    },
+    "overrides": {
+      "events": [
+        {
+          "startMonth": 6,
+          "endMonth": 6,
+          "type": "EQUITY_REDEMPTION",
+          "value": 800000,
+          "gainRatio": 0.5
+        }
+      ]
+    },
+    "expected": {
+      "horizonMonths": 60,
+      "baseline": {
+        "finalNetWorth": 8965401,
+        "minRunwayMonths": 4.87,
+        "totalTaxPaid": 1412133
+      },
+      "whatIf": {
+        "finalNetWorth": 8346831,
+        "minRunwayMonths": 4.87,
+        "lowestLiquidCash": 340633,
+        "lowestCashMonth": 1,
+        "totalTaxPaid": 1447883,
+        "breakEvenMonth": null
+      },
+      "deltas": {
+        "netWorthDiff": -618570,
+        "taxDiff": 35750,
+        "runwayDiffMonths": 0.0
+      },
+      "monthlySeries": [
+        {
+          "month": 1,
+          "baselineNetWorth": 1593033,
+          "whatIfNetWorth": 1593033,
+          "liquidCash": 340633
+        },
+        {
+          "month": 2,
+          "baselineNetWorth": 1686591,
+          "whatIfNetWorth": 1686591,
+          "liquidCash": 381267
+        },
+        {
+          "month": 3,
+          "baselineNetWorth": 1780677,
+          "whatIfNetWorth": 1780677,
+          "liquidCash": 421900
+        },
+        {
+          "month": 4,
+          "baselineNetWorth": 1875298,
+          "whatIfNetWorth": 1875298,
+          "liquidCash": 462533
+        },
+        {
+          "month": 5,
+          "baselineNetWorth": 1970459,
+          "whatIfNetWorth": 1970459,
+          "liquidCash": 503167
+        },
+        {
+          "month": 6,
+          "baselineNetWorth": 2066166,
+          "whatIfNetWorth": 2022416,
+          "liquidCash": 1308050
+        },
+        {
+          "month": 7,
+          "baselineNetWorth": 2162423,
+          "whatIfNetWorth": 2110593,
+          "liquidCash": 1348683
+        },
+        {
+          "month": 8,
+          "baselineNetWorth": 2259236,
+          "whatIfNetWorth": 2199245,
+          "liquidCash": 1389317
+        },
+        {
+          "month": 9,
+          "baselineNetWorth": 2356611,
+          "whatIfNetWorth": 2288378,
+          "liquidCash": 1429950
+        },
+        {
+          "month": 10,
+          "baselineNetWorth": 2454553,
+          "whatIfNetWorth": 2377995,
+          "liquidCash": 1470583
+        },
+        {
+          "month": 11,
+          "baselineNetWorth": 2553069,
+          "whatIfNetWorth": 2468103,
+          "liquidCash": 1511217
+        },
+        {
+          "month": 12,
+          "baselineNetWorth": 2652163,
+          "whatIfNetWorth": 2558705,
+          "liquidCash": 1551850
+        },
+        {
+          "month": 13,
+          "baselineNetWorth": 2757834,
+          "whatIfNetWorth": 2655798,
+          "liquidCash": 1598475
+        },
+        {
+          "month": 14,
+          "baselineNetWorth": 2864095,
+          "whatIfNetWorth": 2753397,
+          "liquidCash": 1645100
+        },
+        {
+          "month": 15,
+          "baselineNetWorth": 2970952,
+          "whatIfNetWorth": 2851505,
+          "liquidCash": 1691725
+        },
+        {
+          "month": 16,
+          "baselineNetWorth": 3078412,
+          "whatIfNetWorth": 2950127,
+          "liquidCash": 1738350
+        },
+        {
+          "month": 17,
+          "baselineNetWorth": 3186480,
+          "whatIfNetWorth": 3049270,
+          "liquidCash": 1784975
+        },
+        {
+          "month": 18,
+          "baselineNetWorth": 3295163,
+          "whatIfNetWorth": 3148938,
+          "liquidCash": 1831600
+        },
+        {
+          "month": 19,
+          "baselineNetWorth": 3404466,
+          "whatIfNetWorth": 3249137,
+          "liquidCash": 1878225
+        },
+        {
+          "month": 20,
+          "baselineNetWorth": 3514396,
+          "whatIfNetWorth": 3349871,
+          "liquidCash": 1924850
+        },
+        {
+          "month": 21,
+          "baselineNetWorth": 3624959,
+          "whatIfNetWorth": 3451146,
+          "liquidCash": 1971475
+        },
+        {
+          "month": 22,
+          "baselineNetWorth": 3736161,
+          "whatIfNetWorth": 3552968,
+          "liquidCash": 2018100
+        },
+        {
+          "month": 23,
+          "baselineNetWorth": 3848009,
+          "whatIfNetWorth": 3655341,
+          "liquidCash": 2064725
+        },
+        {
+          "month": 24,
+          "baselineNetWorth": 3960510,
+          "whatIfNetWorth": 3758272,
+          "liquidCash": 2111350
+        },
+        {
+          "month": 25,
+          "baselineNetWorth": 4079873,
+          "whatIfNetWorth": 3867971,
+          "liquidCash": 2164179
+        },
+        {
+          "month": 26,
+          "baselineNetWorth": 4199901,
+          "whatIfNetWorth": 3978238,
+          "liquidCash": 2217008
+        },
+        {
+          "month": 27,
+          "baselineNetWorth": 4320602,
+          "whatIfNetWorth": 4089079,
+          "liquidCash": 2269837
+        },
+        {
+          "month": 28,
+          "baselineNetWorth": 4441981,
+          "whatIfNetWorth": 4200500,
+          "liquidCash": 2322666
+        },
+        {
+          "month": 29,
+          "baselineNetWorth": 4564045,
+          "whatIfNetWorth": 4312508,
+          "liquidCash": 2375495
+        },
+        {
+          "month": 30,
+          "baselineNetWorth": 4686802,
+          "whatIfNetWorth": 4425107,
+          "liquidCash": 2428324
+        },
+        {
+          "month": 31,
+          "baselineNetWorth": 4810259,
+          "whatIfNetWorth": 4538304,
+          "liquidCash": 2481153
+        },
+        {
+          "month": 32,
+          "baselineNetWorth": 4934421,
+          "whatIfNetWorth": 4652104,
+          "liquidCash": 2533982
+        },
+        {
+          "month": 33,
+          "baselineNetWorth": 5059297,
+          "whatIfNetWorth": 4766514,
+          "liquidCash": 2586811
+        },
+        {
+          "month": 34,
+          "baselineNetWorth": 5184893,
+          "whatIfNetWorth": 4881540,
+          "liquidCash": 2639640
+        },
+        {
+          "month": 35,
+          "baselineNetWorth": 5311217,
+          "whatIfNetWorth": 4997188,
+          "liquidCash": 2692469
+        },
+        {
+          "month": 36,
+          "baselineNetWorth": 5438276,
+          "whatIfNetWorth": 5113465,
+          "liquidCash": 2745298
+        },
+        {
+          "month": 37,
+          "baselineNetWorth": 5572675,
+          "whatIfNetWorth": 5236972,
+          "liquidCash": 2804724
+        },
+        {
+          "month": 38,
+          "baselineNetWorth": 5707822,
+          "whatIfNetWorth": 5361120,
+          "liquidCash": 2864150
+        },
+        {
+          "month": 39,
+          "baselineNetWorth": 5843728,
+          "whatIfNetWorth": 5485916,
+          "liquidCash": 2923576
+        },
+        {
+          "month": 40,
+          "baselineNetWorth": 5980397,
+          "whatIfNetWorth": 5611365,
+          "liquidCash": 2983001
+        },
+        {
+          "month": 41,
+          "baselineNetWorth": 6117840,
+          "whatIfNetWorth": 5737475,
+          "liquidCash": 3042427
+        },
+        {
+          "month": 42,
+          "baselineNetWorth": 6256062,
+          "whatIfNetWorth": 5864251,
+          "liquidCash": 3101853
+        },
+        {
+          "month": 43,
+          "baselineNetWorth": 6395073,
+          "whatIfNetWorth": 5991701,
+          "liquidCash": 3161279
+        },
+        {
+          "month": 44,
+          "baselineNetWorth": 6534879,
+          "whatIfNetWorth": 6119831,
+          "liquidCash": 3220705
+        },
+        {
+          "month": 45,
+          "baselineNetWorth": 6675489,
+          "whatIfNetWorth": 6248648,
+          "liquidCash": 3280131
+        },
+        {
+          "month": 46,
+          "baselineNetWorth": 6816911,
+          "whatIfNetWorth": 6378159,
+          "liquidCash": 3339557
+        },
+        {
+          "month": 47,
+          "baselineNetWorth": 6959153,
+          "whatIfNetWorth": 6508371,
+          "liquidCash": 3398982
+        },
+        {
+          "month": 48,
+          "baselineNetWorth": 7102223,
+          "whatIfNetWorth": 6639291,
+          "liquidCash": 3458408
+        },
+        {
+          "month": 49,
+          "baselineNetWorth": 7252683,
+          "whatIfNetWorth": 6777479,
+          "liquidCash": 3524388
+        },
+        {
+          "month": 50,
+          "baselineNetWorth": 7403988,
+          "whatIfNetWorth": 6916389,
+          "liquidCash": 3590367
+        },
+        {
+          "month": 51,
+          "baselineNetWorth": 7556146,
+          "whatIfNetWorth": 7056029,
+          "liquidCash": 3656346
+        },
+        {
+          "month": 52,
+          "baselineNetWorth": 7709166,
+          "whatIfNetWorth": 7196405,
+          "liquidCash": 3722326
+        },
+        {
+          "month": 53,
+          "baselineNetWorth": 7863056,
+          "whatIfNetWorth": 7337525,
+          "liquidCash": 3788305
+        },
+        {
+          "month": 54,
+          "baselineNetWorth": 8017825,
+          "whatIfNetWorth": 7479397,
+          "liquidCash": 3854284
+        },
+        {
+          "month": 55,
+          "baselineNetWorth": 8173482,
+          "whatIfNetWorth": 7622027,
+          "liquidCash": 3920264
+        },
+        {
+          "month": 56,
+          "baselineNetWorth": 8330036,
+          "whatIfNetWorth": 7765424,
+          "liquidCash": 3986243
+        },
+        {
+          "month": 57,
+          "baselineNetWorth": 8487496,
+          "whatIfNetWorth": 7909595,
+          "liquidCash": 4052222
+        },
+        {
+          "month": 58,
+          "baselineNetWorth": 8645871,
+          "whatIfNetWorth": 8054548,
+          "liquidCash": 4118202
+        },
+        {
+          "month": 59,
+          "baselineNetWorth": 8805169,
+          "whatIfNetWorth": 8200291,
+          "liquidCash": 4184181
+        },
+        {
+          "month": 60,
+          "baselineNetWorth": 8965401,
+          "whatIfNetWorth": 8346831,
+          "liquidCash": 4250160
+        }
+      ]
+    }
+  },
+  {
+    "id": "vec_09_startup_switch",
+    "description": "Startup switch: 25% salary cut months 1-24, then +60% jump months 25-60",
+    "baseline": {
+      "financialYear": "2026-27",
+      "taxRegime": "new",
+      "income": {
+        "annualGross": 2400000,
+        "expectedHikePct": 8,
+        "oldRegimeDeductions": 0
+      },
+      "expenses": {
+        "monthlyFixed": 55000,
+        "monthlyVariable": 25000,
+        "inflationPct": 6
+      },
+      "assets": {
+        "liquidCash": 500000,
+        "equityPortfolio": 1000000,
+        "monthlySip": 40000,
+        "expectedEquityReturnPct": 12
+      }
+    },
+    "overrides": {
+      "events": [
+        {
+          "startMonth": 1,
+          "endMonth": 24,
+          "type": "INCOME_CHANGE",
+          "mode": "absolute",
+          "value": 1800000
+        },
+        {
+          "startMonth": 25,
+          "endMonth": 60,
+          "type": "INCOME_CHANGE",
+          "mode": "absolute",
+          "value": 3840000
+        }
+      ]
+    },
+    "expected": {
+      "horizonMonths": 60,
+      "baseline": {
+        "finalNetWorth": 9788574,
+        "minRunwayMonths": 6.95,
+        "totalTaxPaid": 2095811
+      },
+      "whatIf": {
+        "finalNetWorth": 10409302,
+        "minRunwayMonths": 6.47,
+        "lowestLiquidCash": 517433,
+        "lowestCashMonth": 1,
+        "totalTaxPaid": 2515240,
+        "breakEvenMonth": 44
+      },
+      "deltas": {
+        "netWorthDiff": 620728,
+        "taxDiff": 419429,
+        "runwayDiffMonths": -0.48
+      },
+      "monthlySeries": [
+        {
+          "month": 1,
+          "baselineNetWorth": 1606025,
+          "whatIfNetWorth": 1567833,
+          "liquidCash": 517433
+        },
+        {
+          "month": 2,
+          "baselineNetWorth": 1712554,
+          "whatIfNetWorth": 1636171,
+          "liquidCash": 534867
+        },
+        {
+          "month": 3,
+          "baselineNetWorth": 1819592,
+          "whatIfNetWorth": 1705017,
+          "liquidCash": 552300
+        },
+        {
+          "month": 4,
+          "baselineNetWorth": 1927144,
+          "whatIfNetWorth": 1774378,
+          "liquidCash": 569733
+        },
+        {
+          "month": 5,
+          "baselineNetWorth": 2035216,
+          "whatIfNetWorth": 1844257,
+          "liquidCash": 587167
+        },
+        {
+          "month": 6,
+          "baselineNetWorth": 2143812,
+          "whatIfNetWorth": 1914662,
+          "liquidCash": 604600
+        },
+        {
+          "month": 7,
+          "baselineNetWorth": 2252937,
+          "whatIfNetWorth": 1985596,
+          "liquidCash": 622033
+        },
+        {
+          "month": 8,
+          "baselineNetWorth": 2362598,
+          "whatIfNetWorth": 2057064,
+          "liquidCash": 639467
+        },
+        {
+          "month": 9,
+          "baselineNetWorth": 2472799,
+          "whatIfNetWorth": 2129074,
+          "liquidCash": 656900
+        },
+        {
+          "month": 10,
+          "baselineNetWorth": 2583546,
+          "whatIfNetWorth": 2201629,
+          "liquidCash": 674333
+        },
+        {
+          "month": 11,
+          "baselineNetWorth": 2694843,
+          "whatIfNetWorth": 2274735,
+          "liquidCash": 691767
+        },
+        {
+          "month": 12,
+          "baselineNetWorth": 2806698,
+          "whatIfNetWorth": 2348398,
+          "liquidCash": 709200
+        },
+        {
+          "month": 13,
+          "baselineNetWorth": 2925648,
+          "whatIfNetWorth": 2417823,
+          "liquidCash": 721833
+        },
+        {
+          "month": 14,
+          "baselineNetWorth": 3045166,
+          "whatIfNetWorth": 2487817,
+          "liquidCash": 734467
+        },
+        {
+          "month": 15,
+          "baselineNetWorth": 3165258,
+          "whatIfNetWorth": 2558384,
+          "liquidCash": 747100
+        },
+        {
+          "month": 16,
+          "baselineNetWorth": 3285928,
+          "whatIfNetWorth": 2629530,
+          "liquidCash": 759733
+        },
+        {
+          "month": 17,
+          "baselineNetWorth": 3407184,
+          "whatIfNetWorth": 2701261,
+          "liquidCash": 772367
+        },
+        {
+          "month": 18,
+          "baselineNetWorth": 3529031,
+          "whatIfNetWorth": 2773583,
+          "liquidCash": 785000
+        },
+        {
+          "month": 19,
+          "baselineNetWorth": 3651475,
+          "whatIfNetWorth": 2846502,
+          "liquidCash": 797633
+        },
+        {
+          "month": 20,
+          "baselineNetWorth": 3774522,
+          "whatIfNetWorth": 2920024,
+          "liquidCash": 810267
+        },
+        {
+          "month": 21,
+          "baselineNetWorth": 3898177,
+          "whatIfNetWorth": 2994155,
+          "liquidCash": 822900
+        },
+        {
+          "month": 22,
+          "baselineNetWorth": 4022448,
+          "whatIfNetWorth": 3068901,
+          "liquidCash": 835533
+        },
+        {
+          "month": 23,
+          "baselineNetWorth": 4147340,
+          "whatIfNetWorth": 3144268,
+          "liquidCash": 848167
+        },
+        {
+          "month": 24,
+          "baselineNetWorth": 4272859,
+          "whatIfNetWorth": 3220263,
+          "liquidCash": 860800
+        },
+        {
+          "month": 25,
+          "baselineNetWorth": 4405812,
+          "whatIfNetWorth": 3412879,
+          "liquidCash": 989422
+        },
+        {
+          "month": 26,
+          "baselineNetWorth": 4539405,
+          "whatIfNetWorth": 3606136,
+          "liquidCash": 1118044
+        },
+        {
+          "month": 27,
+          "baselineNetWorth": 4673645,
+          "whatIfNetWorth": 3800039,
+          "liquidCash": 1246666
+        },
+        {
+          "month": 28,
+          "baselineNetWorth": 4808537,
+          "whatIfNetWorth": 3994594,
+          "liquidCash": 1375288
+        },
+        {
+          "month": 29,
+          "baselineNetWorth": 4944089,
+          "whatIfNetWorth": 4189810,
+          "liquidCash": 1503910
+        },
+        {
+          "month": 30,
+          "baselineNetWorth": 5080306,
+          "whatIfNetWorth": 4385691,
+          "liquidCash": 1632532
+        },
+        {
+          "month": 31,
+          "baselineNetWorth": 5217197,
+          "whatIfNetWorth": 4582244,
+          "liquidCash": 1761154
+        },
+        {
+          "month": 32,
+          "baselineNetWorth": 5354766,
+          "whatIfNetWorth": 4779477,
+          "liquidCash": 1889776
+        },
+        {
+          "month": 33,
+          "baselineNetWorth": 5493022,
+          "whatIfNetWorth": 4977396,
+          "liquidCash": 2018398
+        },
+        {
+          "month": 34,
+          "baselineNetWorth": 5631970,
+          "whatIfNetWorth": 5176008,
+          "liquidCash": 2147020
+        },
+        {
+          "month": 35,
+          "baselineNetWorth": 5771619,
+          "whatIfNetWorth": 5375320,
+          "liquidCash": 2275642
+        },
+        {
+          "month": 36,
+          "baselineNetWorth": 5911974,
+          "whatIfNetWorth": 5575339,
+          "liquidCash": 2404264
+        },
+        {
+          "month": 37,
+          "baselineNetWorth": 6060490,
+          "whatIfNetWorth": 5770678,
+          "liquidCash": 2527493
+        },
+        {
+          "month": 38,
+          "baselineNetWorth": 6209727,
+          "whatIfNetWorth": 5966739,
+          "liquidCash": 2650721
+        },
+        {
+          "month": 39,
+          "baselineNetWorth": 6359692,
+          "whatIfNetWorth": 6163528,
+          "liquidCash": 2773950
+        },
+        {
+          "month": 40,
+          "baselineNetWorth": 6510393,
+          "whatIfNetWorth": 6361052,
+          "liquidCash": 2897179
+        },
+        {
+          "month": 41,
+          "baselineNetWorth": 6661837,
+          "whatIfNetWorth": 6559320,
+          "liquidCash": 3020408
+        },
+        {
+          "month": 42,
+          "baselineNetWorth": 6814031,
+          "whatIfNetWorth": 6758337,
+          "liquidCash": 3143636
+        },
+        {
+          "month": 43,
+          "baselineNetWorth": 6966983,
+          "whatIfNetWorth": 6958113,
+          "liquidCash": 3266865
+        },
+        {
+          "month": 44,
+          "baselineNetWorth": 7120701,
+          "whatIfNetWorth": 7158654,
+          "liquidCash": 3390094
+        },
+        {
+          "month": 45,
+          "baselineNetWorth": 7275192,
+          "whatIfNetWorth": 7359969,
+          "liquidCash": 3513322
+        },
+        {
+          "month": 46,
+          "baselineNetWorth": 7430463,
+          "whatIfNetWorth": 7562064,
+          "liquidCash": 3636551
+        },
+        {
+          "month": 47,
+          "baselineNetWorth": 7586523,
+          "whatIfNetWorth": 7764948,
+          "liquidCash": 3759780
+        },
+        {
+          "month": 48,
+          "baselineNetWorth": 7743380,
+          "whatIfNetWorth": 7968628,
+          "liquidCash": 3883009
+        },
+        {
+          "month": 49,
+          "baselineNetWorth": 7909192,
+          "whatIfNetWorth": 8167396,
+          "liquidCash": 4000520
+        },
+        {
+          "month": 50,
+          "baselineNetWorth": 8075815,
+          "whatIfNetWorth": 8366977,
+          "liquidCash": 4118032
+        },
+        {
+          "month": 51,
+          "baselineNetWorth": 8243260,
+          "whatIfNetWorth": 8567378,
+          "liquidCash": 4235544
+        },
+        {
+          "month": 52,
+          "baselineNetWorth": 8411533,
+          "whatIfNetWorth": 8768608,
+          "liquidCash": 4353056
+        },
+        {
+          "month": 53,
+          "baselineNetWorth": 8580644,
+          "whatIfNetWorth": 8970676,
+          "liquidCash": 4470568
+        },
+        {
+          "month": 54,
+          "baselineNetWorth": 8750600,
+          "whatIfNetWorth": 9173588,
+          "liquidCash": 4588080
+        },
+        {
+          "month": 55,
+          "baselineNetWorth": 8921410,
+          "whatIfNetWorth": 9377355,
+          "liquidCash": 4705592
+        },
+        {
+          "month": 56,
+          "baselineNetWorth": 9093083,
+          "whatIfNetWorth": 9581985,
+          "liquidCash": 4823103
+        },
+        {
+          "month": 57,
+          "baselineNetWorth": 9265627,
+          "whatIfNetWorth": 9787486,
+          "liquidCash": 4940615
+        },
+        {
+          "month": 58,
+          "baselineNetWorth": 9439051,
+          "whatIfNetWorth": 9993866,
+          "liquidCash": 5058127
+        },
+        {
+          "month": 59,
+          "baselineNetWorth": 9613364,
+          "whatIfNetWorth": 10201135,
+          "liquidCash": 5175639
+        },
+        {
+          "month": 60,
+          "baselineNetWorth": 9788574,
+          "whatIfNetWorth": 10409302,
+          "liquidCash": 5293151
+        }
+      ]
+    }
+  },
+  {
+    "id": "vec_10_zero_expense_zero_equity",
+    "description": "Zero-expense / zero-equity edge case guarding division-by-zero in runway",
+    "baseline": {
+      "financialYear": "2026-27",
+      "taxRegime": "new",
+      "income": {
+        "annualGross": 1200000,
+        "expectedHikePct": 5,
+        "oldRegimeDeductions": 0
+      },
+      "expenses": {
+        "monthlyFixed": 0,
+        "monthlyVariable": 0,
+        "inflationPct": 6
+      },
+      "assets": {
+        "liquidCash": 500000,
+        "equityPortfolio": 0,
+        "monthlySip": 0,
+        "expectedEquityReturnPct": 12
+      }
+    },
+    "overrides": {
+      "events": [
+        {
+          "startMonth": 12,
+          "endMonth": 12,
+          "type": "LUMP_SUM_OUTFLOW",
+          "value": 100000
+        }
+      ]
+    },
+    "expected": {
+      "horizonMonths": 60,
+      "baseline": {
+        "finalNetWorth": 6909587,
+        "minRunwayMonths": 60.0,
+        "totalTaxPaid": 221170
+      },
+      "whatIf": {
+        "finalNetWorth": 6809587,
+        "minRunwayMonths": 60.0,
+        "lowestLiquidCash": 600000,
+        "lowestCashMonth": 1,
+        "totalTaxPaid": 221170,
+        "breakEvenMonth": null
+      },
+      "deltas": {
+        "netWorthDiff": -100000,
+        "taxDiff": 0,
+        "runwayDiffMonths": 0.0
+      },
+      "monthlySeries": [
+        {
+          "month": 1,
+          "baselineNetWorth": 600000,
+          "whatIfNetWorth": 600000,
+          "liquidCash": 600000
+        },
+        {
+          "month": 2,
+          "baselineNetWorth": 700000,
+          "whatIfNetWorth": 700000,
+          "liquidCash": 700000
+        },
+        {
+          "month": 3,
+          "baselineNetWorth": 800000,
+          "whatIfNetWorth": 800000,
+          "liquidCash": 800000
+        },
+        {
+          "month": 4,
+          "baselineNetWorth": 900000,
+          "whatIfNetWorth": 900000,
+          "liquidCash": 900000
+        },
+        {
+          "month": 5,
+          "baselineNetWorth": 1000000,
+          "whatIfNetWorth": 1000000,
+          "liquidCash": 1000000
+        },
+        {
+          "month": 6,
+          "baselineNetWorth": 1100000,
+          "whatIfNetWorth": 1100000,
+          "liquidCash": 1100000
+        },
+        {
+          "month": 7,
+          "baselineNetWorth": 1200000,
+          "whatIfNetWorth": 1200000,
+          "liquidCash": 1200000
+        },
+        {
+          "month": 8,
+          "baselineNetWorth": 1300000,
+          "whatIfNetWorth": 1300000,
+          "liquidCash": 1300000
+        },
+        {
+          "month": 9,
+          "baselineNetWorth": 1400000,
+          "whatIfNetWorth": 1400000,
+          "liquidCash": 1400000
+        },
+        {
+          "month": 10,
+          "baselineNetWorth": 1500000,
+          "whatIfNetWorth": 1500000,
+          "liquidCash": 1500000
+        },
+        {
+          "month": 11,
+          "baselineNetWorth": 1600000,
+          "whatIfNetWorth": 1600000,
+          "liquidCash": 1600000
+        },
+        {
+          "month": 12,
+          "baselineNetWorth": 1700000,
+          "whatIfNetWorth": 1600000,
+          "liquidCash": 1600000
+        },
+        {
+          "month": 13,
+          "baselineNetWorth": 1805000,
+          "whatIfNetWorth": 1705000,
+          "liquidCash": 1705000
+        },
+        {
+          "month": 14,
+          "baselineNetWorth": 1910000,
+          "whatIfNetWorth": 1810000,
+          "liquidCash": 1810000
+        },
+        {
+          "month": 15,
+          "baselineNetWorth": 2015000,
+          "whatIfNetWorth": 1915000,
+          "liquidCash": 1915000
+        },
+        {
+          "month": 16,
+          "baselineNetWorth": 2120000,
+          "whatIfNetWorth": 2020000,
+          "liquidCash": 2020000
+        },
+        {
+          "month": 17,
+          "baselineNetWorth": 2225000,
+          "whatIfNetWorth": 2125000,
+          "liquidCash": 2125000
+        },
+        {
+          "month": 18,
+          "baselineNetWorth": 2330000,
+          "whatIfNetWorth": 2230000,
+          "liquidCash": 2230000
+        },
+        {
+          "month": 19,
+          "baselineNetWorth": 2435000,
+          "whatIfNetWorth": 2335000,
+          "liquidCash": 2335000
+        },
+        {
+          "month": 20,
+          "baselineNetWorth": 2540000,
+          "whatIfNetWorth": 2440000,
+          "liquidCash": 2440000
+        },
+        {
+          "month": 21,
+          "baselineNetWorth": 2645000,
+          "whatIfNetWorth": 2545000,
+          "liquidCash": 2545000
+        },
+        {
+          "month": 22,
+          "baselineNetWorth": 2750000,
+          "whatIfNetWorth": 2650000,
+          "liquidCash": 2650000
+        },
+        {
+          "month": 23,
+          "baselineNetWorth": 2855000,
+          "whatIfNetWorth": 2755000,
+          "liquidCash": 2755000
+        },
+        {
+          "month": 24,
+          "baselineNetWorth": 2960000,
+          "whatIfNetWorth": 2860000,
+          "liquidCash": 2860000
+        },
+        {
+          "month": 25,
+          "baselineNetWorth": 3066090,
+          "whatIfNetWorth": 2966090,
+          "liquidCash": 2966090
+        },
+        {
+          "month": 26,
+          "baselineNetWorth": 3172180,
+          "whatIfNetWorth": 3072180,
+          "liquidCash": 3072180
+        },
+        {
+          "month": 27,
+          "baselineNetWorth": 3278270,
+          "whatIfNetWorth": 3178270,
+          "liquidCash": 3178270
+        },
+        {
+          "month": 28,
+          "baselineNetWorth": 3384360,
+          "whatIfNetWorth": 3284360,
+          "liquidCash": 3284360
+        },
+        {
+          "month": 29,
+          "baselineNetWorth": 3490450,
+          "whatIfNetWorth": 3390450,
+          "liquidCash": 3390450
+        },
+        {
+          "month": 30,
+          "baselineNetWorth": 3596540,
+          "whatIfNetWorth": 3496540,
+          "liquidCash": 3496540
+        },
+        {
+          "month": 31,
+          "baselineNetWorth": 3702630,
+          "whatIfNetWorth": 3602630,
+          "liquidCash": 3602630
+        },
+        {
+          "month": 32,
+          "baselineNetWorth": 3808720,
+          "whatIfNetWorth": 3708720,
+          "liquidCash": 3708720
+        },
+        {
+          "month": 33,
+          "baselineNetWorth": 3914810,
+          "whatIfNetWorth": 3814810,
+          "liquidCash": 3814810
+        },
+        {
+          "month": 34,
+          "baselineNetWorth": 4020900,
+          "whatIfNetWorth": 3920900,
+          "liquidCash": 3920900
+        },
+        {
+          "month": 35,
+          "baselineNetWorth": 4126990,
+          "whatIfNetWorth": 4026990,
+          "liquidCash": 4026990
+        },
+        {
+          "month": 36,
+          "baselineNetWorth": 4233080,
+          "whatIfNetWorth": 4133080,
+          "liquidCash": 4133080
+        },
+        {
+          "month": 37,
+          "baselineNetWorth": 4342159,
+          "whatIfNetWorth": 4242159,
+          "liquidCash": 4242159
+        },
+        {
+          "month": 38,
+          "baselineNetWorth": 4451237,
+          "whatIfNetWorth": 4351237,
+          "liquidCash": 4351237
+        },
+        {
+          "month": 39,
+          "baselineNetWorth": 4560316,
+          "whatIfNetWorth": 4460316,
+          "liquidCash": 4460316
+        },
+        {
+          "month": 40,
+          "baselineNetWorth": 4669394,
+          "whatIfNetWorth": 4569394,
+          "liquidCash": 4569394
+        },
+        {
+          "month": 41,
+          "baselineNetWorth": 4778473,
+          "whatIfNetWorth": 4678473,
+          "liquidCash": 4678473
+        },
+        {
+          "month": 42,
+          "baselineNetWorth": 4887551,
+          "whatIfNetWorth": 4787551,
+          "liquidCash": 4787551
+        },
+        {
+          "month": 43,
+          "baselineNetWorth": 4996630,
+          "whatIfNetWorth": 4896630,
+          "liquidCash": 4896630
+        },
+        {
+          "month": 44,
+          "baselineNetWorth": 5105708,
+          "whatIfNetWorth": 5005708,
+          "liquidCash": 5005708
+        },
+        {
+          "month": 45,
+          "baselineNetWorth": 5214787,
+          "whatIfNetWorth": 5114787,
+          "liquidCash": 5114787
+        },
+        {
+          "month": 46,
+          "baselineNetWorth": 5323865,
+          "whatIfNetWorth": 5223865,
+          "liquidCash": 5223865
+        },
+        {
+          "month": 47,
+          "baselineNetWorth": 5432944,
+          "whatIfNetWorth": 5332944,
+          "liquidCash": 5332944
+        },
+        {
+          "month": 48,
+          "baselineNetWorth": 5542023,
+          "whatIfNetWorth": 5442023,
+          "liquidCash": 5442023
+        },
+        {
+          "month": 49,
+          "baselineNetWorth": 5655986,
+          "whatIfNetWorth": 5555986,
+          "liquidCash": 5555986
+        },
+        {
+          "month": 50,
+          "baselineNetWorth": 5769950,
+          "whatIfNetWorth": 5669950,
+          "liquidCash": 5669950
+        },
+        {
+          "month": 51,
+          "baselineNetWorth": 5883914,
+          "whatIfNetWorth": 5783914,
+          "liquidCash": 5783914
+        },
+        {
+          "month": 52,
+          "baselineNetWorth": 5997878,
+          "whatIfNetWorth": 5897878,
+          "liquidCash": 5897878
+        },
+        {
+          "month": 53,
+          "baselineNetWorth": 6111841,
+          "whatIfNetWorth": 6011841,
+          "liquidCash": 6011841
+        },
+        {
+          "month": 54,
+          "baselineNetWorth": 6225805,
+          "whatIfNetWorth": 6125805,
+          "liquidCash": 6125805
+        },
+        {
+          "month": 55,
+          "baselineNetWorth": 6339769,
+          "whatIfNetWorth": 6239769,
+          "liquidCash": 6239769
+        },
+        {
+          "month": 56,
+          "baselineNetWorth": 6453732,
+          "whatIfNetWorth": 6353732,
+          "liquidCash": 6353732
+        },
+        {
+          "month": 57,
+          "baselineNetWorth": 6567696,
+          "whatIfNetWorth": 6467696,
+          "liquidCash": 6467696
+        },
+        {
+          "month": 58,
+          "baselineNetWorth": 6681660,
+          "whatIfNetWorth": 6581660,
+          "liquidCash": 6581660
+        },
+        {
+          "month": 59,
+          "baselineNetWorth": 6795624,
+          "whatIfNetWorth": 6695624,
+          "liquidCash": 6695624
+        },
+        {
+          "month": 60,
+          "baselineNetWorth": 6909587,
+          "whatIfNetWorth": 6809587,
+          "liquidCash": 6809587
+        }
+      ]
+    }
+  }
+]
