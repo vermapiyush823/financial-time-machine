@@ -1,0 +1,26 @@
+{
+  "name": "finance_vector_index",
+  "type": "vectorSearch",
+  "definition": {
+    "fields": [
+      {
+        "type": "vector",
+        "path": "embedding",
+        "numDimensions": 3072,
+        "similarity": "cosine"
+      },
+      {
+        "type": "filter",
+        "path": "financialYear"
+      },
+      {
+        "type": "filter",
+        "path": "topic"
+      },
+      {
+        "type": "filter",
+        "path": "regime"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "finance_bm25_index",
+  "type": "search",
+  "definition": {
+    "mappings": {
+      "dynamic": false,
+      "fields": {
+        "content": {
+          "type": "string",
+          "analyzer": "lucene.standard",
+          "similarity": {
+            "type": "bm25"
+          }
+        },
+        "sectionRef": {
+          "type": "string",
+          "analyzer": "lucene.standard",
+          "similarity": {
+            "type": "bm25"
+          }
+        },
+        "financialYear": {
+          "type": "token"
+        },
+        "topic": {
+          "type": "token"
+        },
+        "regime": {
+          "type": "token"
+        }
+      }
+    }
+  }
+}

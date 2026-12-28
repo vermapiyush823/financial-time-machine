@@ -12,6 +12,12 @@ class Settings(BaseSettings):
     mongodb_db_name: str = "ftm"
     redis_url: str = ""
     cors_origins: str = "http://localhost:3000"
+    gemini_api_key: str = ""
+    gemini_embedding_model: str = "gemini-embedding-001"
+    gemini_embedding_dimensions: int = 3072
+    rag_min_rrf_score: float = 0.014
+    rag_min_vector_score: float = 0.55
+    rag_min_bm25_score: float = 0.5
 
     model_config = SettingsConfigDict(
         env_file=ENV_FILE_PATH,

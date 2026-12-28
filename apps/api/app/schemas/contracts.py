@@ -23,6 +23,10 @@ AgentStatus = Literal["GREEN", "YELLOW", "RED"]
 OverallVerdict = Literal["GO", "CONDITIONAL_GO", "NO_GO"]
 ConnectionStatus = Literal["connected", "disconnected"]
 
+ChunkRegime = Literal["new", "old", "both"]
+FinanceTopic = Literal["income_tax", "capital_gains", "freelance", "retirement", "loans"]
+RagSearchStatus = Literal["OK", "NO_VERIFIED_DOC_FOUND"]
+
 
 class IncomeProfile(BaseModel):
     """User income and deduction configuration."""
@@ -264,3 +268,55 @@ class HealthResponse(BaseModel):
     service: str
     mongo: ConnectionStatus
     redis: ConnectionStatus
+
+
+class FinanceDocChunk(BaseModel):
+    """Chunked FY 2026-27 finance document record with strict retrieval metadata."""
+
+    chunkId: str = Field(min_length=1)
+    financialYear: FinancialYear = "2026-27"
+    regime: ChunkRegime
+    topic: FinanceTopic
+    sourceDoc: str = Field(min_length=1)
+    sectionRef: str = Field(min_length=1)
+    content: str = Field(min_length=1)
+
+
+class SearchFinanceDocsInput(BaseModel):
+    """Tool input contract for Hybrid RAG search over FY 2026-27 finance docs."""
+
+    query: str = Field(min_length=1)
+    topic: str | None = None
+    regime: str | None = None
+
+    @field_validator("query")
+    @classmethod
+    def _validate_query(cls, value: str) -> str:
+        stripped = value.strip()
+        if not stripped:
+            raise ValueError("query must not be blank")
+        return stripped
+
+    @field_validator("topic", "regime", mode="before")
+    @classmethod
+    def _normalize_optional_filter(cls, value: str | None) -> str | None:
+        if value is None:
+            return None
+        stripped = str(value).strip()
+        return stripped or None
+
+
+class RetrievedChunk(BaseModel):
+    """Single retrieved and RRF-scored finance documentation chunk."""
+
+    sourceDoc: str
+    sectionRef: str
+    content: str
+    score: float
+
+
+class SearchFinanceDocsOutput(BaseModel):
+    """Tool output contract for Hybrid RAG search with explicit empty fallback."""
+
+    status: RagSearchStatus
+    chunks: list[RetrievedChunk] = Field(default_factory=list)
