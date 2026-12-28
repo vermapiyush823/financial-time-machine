@@ -2,22 +2,60 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from decimal import ROUND_HALF_UP, Decimal
-from typing import Literal
 
-from pydantic import BaseModel, Field, field_validator, model_validator
+from app.schemas.contracts import (
+    HORIZON_MONTHS,
+    AssetProfile,
+    BaselineProfile,
+    BaselineSummary,
+    ExpenseProfile,
+    FinancialYear,
+    GroundTruthReport,
+    IncomeProfile,
+    MonthlySeriesPoint,
+    ScenarioEvent,
+    ScenarioEventMode,
+    ScenarioEventType,
+    ScenarioOverrides,
+    SimulationDeltas,
+    TaxRegime,
+    WhatIfSummary,
+)
 
-FinancialYear = Literal["2026-27"]
-TaxRegime = Literal["new", "old"]
-ScenarioEventType = Literal[
-    "INCOME_CHANGE",
-    "EXPENSE_CHANGE",
-    "LUMP_SUM_OUTFLOW",
-    "EMI_ADD",
-    "EQUITY_REDEMPTION",
+__all__ = [
+    "ANNUAL_LTCG_EXEMPTION",
+    "CESS_MULTIPLIER",
+    "ESCALATION_MONTHS",
+    "HORIZON_MONTHS",
+    "LTCG_TAX_RATE",
+    "NEW_REGIME_REBATE_LIMIT",
+    "NEW_REGIME_SLABS",
+    "NEW_REGIME_STD_DEDUCTION",
+    "OLD_REGIME_REBATE_LIMIT",
+    "OLD_REGIME_SLABS",
+    "OLD_REGIME_STD_DEDUCTION",
+    "AssetProfile",
+    "BaselineProfile",
+    "BaselineSummary",
+    "ExpenseProfile",
+    "FinancialYear",
+    "GroundTruthReport",
+    "IncomeProfile",
+    "MonthlySeriesPoint",
+    "ScenarioEvent",
+    "ScenarioEventMode",
+    "ScenarioEventType",
+    "ScenarioOverrides",
+    "SimulationDeltas",
+    "TaxRegime",
+    "WhatIfSummary",
+    "calculate_annual_income_tax",
+    "calculate_ltcg_tax",
+    "round_rupee",
+    "round_two_decimals",
+    "simulate_scenario",
 ]
-ScenarioEventMode = Literal["delta", "absolute"]
 
-HORIZON_MONTHS = 60
 ESCALATION_MONTHS = frozenset({13, 25, 37, 49})
 
 NEW_REGIME_STD_DEDUCTION = 75_000.0
@@ -44,125 +82,6 @@ OLD_REGIME_SLABS: tuple[tuple[float, float], ...] = (
 CESS_MULTIPLIER = 1.04
 ANNUAL_LTCG_EXEMPTION = 125_000.0
 LTCG_TAX_RATE = 0.125
-
-
-class IncomeProfile(BaseModel):
-    """User income and deduction configuration."""
-
-    annualGross: float = Field(ge=0.0)
-    expectedHikePct: float
-    oldRegimeDeductions: float = Field(default=0.0, ge=0.0)
-
-    @field_validator("oldRegimeDeductions", mode="before")
-    @classmethod
-    def _default_deductions(cls, value: float | None) -> float:
-        return 0.0 if value is None else value
-
-
-class ExpenseProfile(BaseModel):
-    """Monthly recurring expenses and inflation assumption."""
-
-    monthlyFixed: float = Field(ge=0.0)
-    monthlyVariable: float = Field(ge=0.0)
-    inflationPct: float
-
-
-class AssetProfile(BaseModel):
-    """Starting balances, monthly SIP, and equity return expectation."""
-
-    liquidCash: float
-    equityPortfolio: float = Field(ge=0.0)
-    monthlySip: float = Field(ge=0.0)
-    expectedEquityReturnPct: float
-
-
-class BaselineProfile(BaseModel):
-    """Base 60-month financial profile for simulation."""
-
-    financialYear: FinancialYear = "2026-27"
-    taxRegime: TaxRegime
-    income: IncomeProfile
-    expenses: ExpenseProfile
-    assets: AssetProfile
-
-
-class ScenarioEvent(BaseModel):
-    """Single deterministic What-If event applied over a month range."""
-
-    startMonth: int = Field(ge=1, le=HORIZON_MONTHS)
-    endMonth: int = Field(ge=1, le=HORIZON_MONTHS)
-    type: ScenarioEventType
-    mode: ScenarioEventMode = "delta"
-    value: float
-    gainRatio: float = Field(default=0.5, ge=0.0, le=1.0)
-
-    @field_validator("mode", mode="before")
-    @classmethod
-    def _default_mode(cls, value: ScenarioEventMode | None) -> ScenarioEventMode:
-        return "delta" if value is None else value
-
-    @field_validator("gainRatio", mode="before")
-    @classmethod
-    def _default_gain_ratio(cls, value: float | None) -> float:
-        return 0.5 if value is None else value
-
-    @model_validator(mode="after")
-    def _validate_month_range(self) -> ScenarioEvent:
-        if self.endMonth < self.startMonth:
-            raise ValueError("endMonth must be greater than or equal to startMonth")
-        return self
-
-
-class ScenarioOverrides(BaseModel):
-    """Patch container holding scenario events."""
-
-    events: list[ScenarioEvent] = Field(default_factory=list)
-
-
-class BaselineSummary(BaseModel):
-    """Rounded baseline trajectory summary."""
-
-    finalNetWorth: int
-    minRunwayMonths: float
-    totalTaxPaid: int
-
-
-class WhatIfSummary(BaseModel):
-    """Rounded what-if trajectory summary with liquidity risk markers."""
-
-    finalNetWorth: int
-    minRunwayMonths: float
-    lowestLiquidCash: int
-    lowestCashMonth: int
-    totalTaxPaid: int
-    breakEvenMonth: int | None
-
-
-class SimulationDeltas(BaseModel):
-    """Differences between What-If and Baseline summaries."""
-
-    netWorthDiff: int
-    taxDiff: int
-    runwayDiffMonths: float
-
-
-class MonthlySeriesPoint(BaseModel):
-    """Single monthly trajectory point for Baseline vs What-If comparison."""
-
-    month: int
-    baselineNetWorth: int
-    whatIfNetWorth: int
-    liquidCash: int
-
-
-class GroundTruthReport(BaseModel):
-    """Authoritative deterministic 60-month simulation report."""
-
-    horizonMonths: Literal[60] = HORIZON_MONTHS
-    baseline: BaselineSummary
-    whatIf: WhatIfSummary
-    deltas: SimulationDeltas
-    monthlySeries: list[MonthlySeriesPoint]
 
 
 @dataclass

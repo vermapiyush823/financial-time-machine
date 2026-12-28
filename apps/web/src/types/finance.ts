@@ -11,6 +11,12 @@ export type ScenarioEventType =
 
 export type ScenarioEventMode = "delta" | "absolute";
 
+export type AgentName = "tax" | "risk" | "career";
+
+export type AgentStatus = "GREEN" | "YELLOW" | "RED";
+
+export type OverallVerdict = "GO" | "CONDITIONAL_GO" | "NO_GO";
+
 export interface IncomeProfile {
   annualGross: number;
   expectedHikePct: number;
@@ -36,6 +42,12 @@ export interface BaselineProfile {
   income: IncomeProfile;
   expenses: ExpenseProfile;
   assets: AssetProfile;
+}
+
+export interface BaselineProfileOut extends BaselineProfile {
+  id: string;
+  userId: string;
+  updatedAt: string;
 }
 
 export interface ScenarioEvent {
@@ -85,4 +97,56 @@ export interface GroundTruthReport {
   whatIf: WhatIfSummary;
   deltas: SimulationDeltas;
   monthlySeries: MonthlySeriesPoint[];
+}
+
+export interface Citation {
+  sourceDoc: string;
+  sectionRef: string;
+  snippet: string;
+}
+
+export interface AgentVerdict {
+  agent: AgentName;
+  status: AgentStatus;
+  headline: string;
+  reasoning: string;
+  actionItems: string[];
+  citations: Citation[];
+}
+
+export interface SynthesizerVerdict {
+  overallVerdict: OverallVerdict;
+  conflictSummary: string;
+  safeCondition: string;
+}
+
+export interface AgentVerdicts {
+  tax?: AgentVerdict | null;
+  risk?: AgentVerdict | null;
+  career?: AgentVerdict | null;
+  synthesizer?: SynthesizerVerdict | null;
+}
+
+export interface ScenarioBranchCreate {
+  title: string;
+  overrides: ScenarioOverrides;
+  parentBranchId?: string | null;
+}
+
+export interface ScenarioBranchFork {
+  title?: string | null;
+  overrides?: ScenarioOverrides | null;
+}
+
+export interface ScenarioBranch {
+  id: string;
+  userId: string;
+  baselineId: string;
+  parentBranchId: string | null;
+  title: string;
+  scenarioHash: string;
+  overrides: ScenarioOverrides;
+  groundTruth: GroundTruthReport;
+  agentVerdicts: AgentVerdicts;
+  createdAt: string;
 }

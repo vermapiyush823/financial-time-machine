@@ -1,37 +1,35 @@
-from fastapi import FastAPI
+from __future__ import annotations
+
+import asyncio
+from collections.abc import AsyncIterator
+from contextlib import asynccontextmanager
+from typing import Annotated
+
+from fastapi import Depends, FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from pydantic import BaseModel
-from pydantic_settings import BaseSettings, SettingsConfigDict
+
+from app.core.config import settings
+from app.core.deps import check_mongo_connected, check_redis_connected
+from app.db.mongo import close_mongo, init_mongo
+from app.db.redis_client import close_redis, init_redis
+from app.routes import baseline, branches
+from app.schemas.contracts import HealthResponse
 
 
-class Settings(BaseSettings):
-    """Application configuration loaded from environment variables."""
+@asynccontextmanager
+async def lifespan(_: FastAPI) -> AsyncIterator[None]:
+    """Manage async MongoDB and Redis lifecycle cleanly without crashing startup."""
+    await asyncio.gather(init_mongo(), init_redis())
+    try:
+        yield
+    finally:
+        await asyncio.gather(close_mongo(), close_redis())
 
-    cors_origins: str = "http://localhost:3000"
-
-    model_config = SettingsConfigDict(
-        env_file=".env",
-        env_file_encoding="utf-8",
-        extra="ignore",
-    )
-
-    @property
-    def cors_origin_list(self) -> list[str]:
-        return [origin.strip() for origin in self.cors_origins.split(",") if origin.strip()]
-
-
-class HealthResponse(BaseModel):
-    """Health check response schema."""
-
-    status: str
-    service: str
-
-
-settings = Settings()
 
 app = FastAPI(
     title="What-If Financial Time Machine API",
     version="0.1.0",
+    lifespan=lifespan,
 )
 
 app.add_middleware(
@@ -42,8 +40,19 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+app.include_router(baseline.router)
+app.include_router(branches.router)
+
 
 @app.get("/health", response_model=HealthResponse)
-def health_check() -> HealthResponse:
-    """Return service health status."""
-    return HealthResponse(status="ok", service="ftm-api")
+async def health_check(
+    mongo_ok: Annotated[bool, Depends(check_mongo_connected)],
+    redis_ok: Annotated[bool, Depends(check_redis_connected)],
+) -> HealthResponse:
+    """Return service and datastore health status."""
+    return HealthResponse(
+        status="ok",
+        service="ftm-api",
+        mongo="connected" if mongo_ok else "disconnected",
+        redis="connected" if redis_ok else "disconnected",
+    )
